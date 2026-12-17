@@ -1,0 +1,11 @@
+# Versions used for the Swin-T run on Kaggle (Python 3.13, Tesla T4, CUDA 13.0).
+# The ResNet-18 run used a local RTX 4070 SUPER; any recent torch 2.x / timm 1.x should work.
+torch==2.11.0
+torchvision
+timm==1.0.32
+scikit-learn
+scipy
+numpy
+pandas
+matplotlib
+pillow

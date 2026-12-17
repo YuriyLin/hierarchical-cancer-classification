@@ -1,0 +1,27 @@
+# data and large artifacts (never commit the dataset)
+data/
+Multi Cancer/
+*.zip
+outputs*/
+checkpoints/
+*.pt
+*.pth
+*.npz
+split_*.csv
+*.log
+# kaggle
+kaggle/kernel-metadata.json
+kaggle_*output*/
+# python / editors
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+~$*
+# slides
+*.pptx
