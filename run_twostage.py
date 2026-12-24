@@ -1,4 +1,4 @@
-"""Organ-first two-stage triage vs. a flat 26-way classifier, on a leakage-free group split."""
+"""Organ-first two-stage triage vs. a flat 26-way classifier, on a near-duplicate-aware group split."""
 import argparse
 import gc
 import json

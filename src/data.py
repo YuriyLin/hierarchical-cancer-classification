@@ -56,7 +56,7 @@ def class_names(df: pd.DataFrame):
 
 def random_split(df, n_train, n_val, n_test, seed=42, groups=None):
     """Per-class split. If `groups` (array aligned with df) is given, whole
-    near-duplicate groups go to one side only (leakage-free split)."""
+    near-duplicate groups go to one side only."""
     rng = np.random.default_rng(seed)
     parts = {"train": [], "val": [], "test": []}
     for _, g in df.groupby("subtype"):

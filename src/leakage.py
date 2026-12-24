@@ -7,7 +7,7 @@ put an image in train and its rotated copy in test -> optimistic accuracy.
 We compute a rotation/flip-invariant perceptual hash (pHash over the 8 dihedral
 variants, keep the minimum), link images whose hashes differ by <= `thr` bits
 (within the same subtype), and union them into groups. The groups are then used
-for a leakage-free split (data.random_split(groups=...)).
+for a near-duplicate-aware split (data.random_split(groups=...)).
 Note: pHash misses crop/zoom augmentation, so the duplicate rate is a lower bound.
 """
 from __future__ import annotations
