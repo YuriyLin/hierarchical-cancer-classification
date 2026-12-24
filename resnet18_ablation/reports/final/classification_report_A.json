@@ -1,0 +1,171 @@
+{
+  "Multi Cancer/Multi Cancer/ALL/all_benign": {
+    "precision": 0.9896694214876033,
+    "recall": 0.9599198396793587,
+    "f1-score": 0.9745676500508647,
+    "support": 998.0
+  },
+  "Multi Cancer/Multi Cancer/ALL/all_early": {
+    "precision": 0.9663366336633663,
+    "recall": 0.9799196787148594,
+    "f1-score": 0.9730807577268196,
+    "support": 996.0
+  },
+  "Multi Cancer/Multi Cancer/ALL/all_pre": {
+    "precision": 0.9820717131474104,
+    "recall": 0.9879759519038076,
+    "f1-score": 0.985014985014985,
+    "support": 998.0
+  },
+  "Multi Cancer/Multi Cancer/ALL/all_pro": {
+    "precision": 0.9871031746031746,
+    "recall": 0.996993987975952,
+    "f1-score": 0.9920239282153539,
+    "support": 998.0
+  },
+  "Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma": {
+    "precision": 0.9577603143418467,
+    "recall": 0.975975975975976,
+    "f1-score": 0.9667823500247893,
+    "support": 999.0
+  },
+  "Multi Cancer/Multi Cancer/Brain Cancer/brain_menin": {
+    "precision": 0.9159159159159159,
+    "recall": 0.917753259779338,
+    "f1-score": 0.9168336673346693,
+    "support": 997.0
+  },
+  "Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor": {
+    "precision": 0.9538934426229508,
+    "recall": 0.9338014042126379,
+    "f1-score": 0.9437404967055246,
+    "support": 997.0
+  },
+  "Multi Cancer/Multi Cancer/Breast Cancer/breast_benign": {
+    "precision": 0.994824016563147,
+    "recall": 0.9629258517034068,
+    "f1-score": 0.9786150712830958,
+    "support": 998.0
+  },
+  "Multi Cancer/Multi Cancer/Breast Cancer/breast_malignant": {
+    "precision": 0.9696376101860921,
+    "recall": 0.990990990990991,
+    "f1-score": 0.9801980198019802,
+    "support": 999.0
+  },
+  "Multi Cancer/Multi Cancer/Cervical Cancer/cervix_dyk": {
+    "precision": 0.959122632103689,
+    "recall": 0.9658634538152611,
+    "f1-score": 0.9624812406203102,
+    "support": 996.0
+  },
+  "Multi Cancer/Multi Cancer/Cervical Cancer/cervix_koc": {
+    "precision": 0.9263157894736842,
+    "recall": 0.969939879759519,
+    "f1-score": 0.9476260401370533,
+    "support": 998.0
+  },
+  "Multi Cancer/Multi Cancer/Cervical Cancer/cervix_mep": {
+    "precision": 0.9842436974789915,
+    "recall": 0.9379379379379379,
+    "f1-score": 0.9605330599692465,
+    "support": 999.0
+  },
+  "Multi Cancer/Multi Cancer/Cervical Cancer/cervix_pab": {
+    "precision": 0.9949799196787149,
+    "recall": 0.991991991991992,
+    "f1-score": 0.993483709273183,
+    "support": 999.0
+  },
+  "Multi Cancer/Multi Cancer/Cervical Cancer/cervix_sfi": {
+    "precision": 0.9889336016096579,
+    "recall": 0.9849699398797596,
+    "f1-score": 0.9869477911646586,
+    "support": 998.0
+  },
+  "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_normal": {
+    "precision": 0.9679878048780488,
+    "recall": 0.8906030855539971,
+    "f1-score": 0.9276844411979547,
+    "support": 713.0
+  },
+  "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_tumor": {
+    "precision": 0.9260663507109005,
+    "recall": 0.9789579158316634,
+    "f1-score": 0.9517778860204579,
+    "support": 998.0
+  },
+  "Multi Cancer/Multi Cancer/Lung and Colon Cancer/colon_aca": {
+    "precision": 0.9946638207043756,
+    "recall": 0.9810526315789474,
+    "f1-score": 0.9878113407525172,
+    "support": 950.0
+  },
+  "Multi Cancer/Multi Cancer/Lung and Colon Cancer/colon_bnt": {
+    "precision": 0.9824198552223371,
+    "recall": 0.9978991596638656,
+    "f1-score": 0.9900990099009901,
+    "support": 952.0
+  },
+  "Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca": {
+    "precision": 0.9494623655913978,
+    "recall": 0.936373276776246,
+    "f1-score": 0.9428723972237053,
+    "support": 943.0
+  },
+  "Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_bnt": {
+    "precision": 0.997872340425532,
+    "recall": 0.997872340425532,
+    "f1-score": 0.997872340425532,
+    "support": 940.0
+  },
+  "Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_scc": {
+    "precision": 0.9350785340314136,
+    "recall": 0.9479830148619958,
+    "f1-score": 0.94148655772272,
+    "support": 942.0
+  },
+  "Multi Cancer/Multi Cancer/Lymphoma/lymph_cll": {
+    "precision": 0.7835497835497836,
+    "recall": 0.9059059059059059,
+    "f1-score": 0.840297121634169,
+    "support": 999.0
+  },
+  "Multi Cancer/Multi Cancer/Lymphoma/lymph_fl": {
+    "precision": 0.8478478478478478,
+    "recall": 0.8504016064257028,
+    "f1-score": 0.8491228070175438,
+    "support": 996.0
+  },
+  "Multi Cancer/Multi Cancer/Lymphoma/lymph_mcl": {
+    "precision": 0.8940476190476191,
+    "recall": 0.7525050100200401,
+    "f1-score": 0.8171926006528836,
+    "support": 998.0
+  },
+  "Multi Cancer/Multi Cancer/Oral Cancer/oral_normal": {
+    "precision": 0.6657663740715732,
+    "recall": 0.986986986986987,
+    "f1-score": 0.7951612903225806,
+    "support": 999.0
+  },
+  "Multi Cancer/Multi Cancer/Oral Cancer/oral_scc": {
+    "precision": 0.9732824427480916,
+    "recall": 0.5105105105105106,
+    "f1-score": 0.66973079448457,
+    "support": 999.0
+  },
+  "accuracy": 0.934485609669672,
+  "macro avg": {
+    "precision": 0.9418789623732755,
+    "recall": 0.9343850611100842,
+    "f1-score": 0.9335783597953137,
+    "support": 25399.0
+  },
+  "weighted avg": {
+    "precision": 0.9412778057142325,
+    "recall": 0.934485609669672,
+    "f1-score": 0.9332438337399938,
+    "support": 25399.0
+  }
+}

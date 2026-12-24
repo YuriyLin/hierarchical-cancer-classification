@@ -1,0 +1,21 @@
+{
+  "manifest_sha256": "9fdec42adb5492dc466d767adcd7075a0ea94c5acb50424eec2913935de40dbd",
+  "batch_size": 16,
+  "workers": 0,
+  "batches": 200,
+  "profiles": {
+    "A": {
+      "samples": 3200,
+      "seconds": 16.403068125015125,
+      "images_per_second": 195.08545447786764,
+      "estimated_full_train_seconds": 398.1434710644296
+    },
+    "B": {
+      "samples": 3200,
+      "seconds": 29.780596458003856,
+      "images_per_second": 107.45251541595519,
+      "estimated_full_train_seconds": 722.8495275268986
+    }
+  },
+  "purpose": "Short training throughput probes; no evaluation or model selection"
+}

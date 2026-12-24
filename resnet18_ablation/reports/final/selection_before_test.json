@@ -1,0 +1,49 @@
+{
+  "frozen_at": "2026-12-14T16:29:49.240539+08:00",
+  "selection_metric": "validation Macro-F1",
+  "selected_experiment_before_test": "B",
+  "manifest_sha256": "9fdec42adb5492dc466d767adcd7075a0ea94c5acb50424eec2913935de40dbd",
+  "test_images": 25399,
+  "checkpoints": [
+    {
+      "experiment": "A",
+      "checkpoint": "runs/formal_A/best.pt",
+      "checkpoint_sha256": "daa377d91aef6a95cbe705407e165f54349037511b4bbbab02347b58ab985ea6",
+      "best_epoch": 4,
+      "validation": {
+        "loss": 0.18250828157764284,
+        "accuracy": 0.9315373787926181,
+        "macro_f1": 0.9305957169326194,
+        "samples": 25576
+      },
+      "epoch_train_val_seconds": 2549.651467542164
+    },
+    {
+      "experiment": "B",
+      "checkpoint": "runs/formal_B/best.pt",
+      "checkpoint_sha256": "f24bd1d6c9ae1d7e551cfe1959d2af60f95f11f08f3fdcd528bfd02f39645461",
+      "best_epoch": 4,
+      "validation": {
+        "loss": 0.0504864135879444,
+        "accuracy": 0.9836174538629966,
+        "macro_f1": 0.9834552516141866,
+        "samples": 25576
+      },
+      "epoch_train_val_seconds": 4381.5804919599905
+    },
+    {
+      "experiment": "C",
+      "checkpoint": "runs/formal_C/best.pt",
+      "checkpoint_sha256": "6fb8872c9ade7fb07e6e7deac7716d8f443a003a73b36998f4cb4dc10164c41f",
+      "best_epoch": 4,
+      "validation": {
+        "loss": 0.056068584517804,
+        "accuracy": 0.9813106036909602,
+        "macro_f1": 0.981105921194168,
+        "samples": 25576
+      },
+      "epoch_train_val_seconds": 4553.749826873129
+    }
+  ],
+  "policy": "Evaluate all three fixed models once for comparison; no test-driven tuning or reselection."
+}

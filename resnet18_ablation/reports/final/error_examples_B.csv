@@ -1,0 +1,13 @@
+path,group,true,predicted,confidence
+Multi Cancer/Multi Cancer/Cervical Cancer/cervix_mep/cervix_mep_4296.jpg,image_059295,cervix_mep,cervix_dyk,0.9999723434448242
+Multi Cancer/Multi Cancer/Kidney Cancer/kidney_normal/kidney_normal_2195.jpg,image_072174,kidney_normal,kidney_tumor,0.9999576807022095
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_1347.jpg,image_026346,brain_menin,brain_tumor,0.999854326248169
+Multi Cancer/Multi Cancer/Oral Cancer/oral_normal/oral_normal_3234.jpg,image_123234,oral_normal,oral_scc,0.9997169375419617
+Multi Cancer/Multi Cancer/Cervical Cancer/cervix_mep/cervix_mep_4695.jpg,image_059694,cervix_mep,cervix_koc,0.9993894100189209
+Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma/brain_glioma_3567.jpg,image_023566,brain_glioma,brain_tumor,0.9993489384651184
+Multi Cancer/Multi Cancer/Oral Cancer/oral_normal/oral_normal_3570.jpg,image_123570,oral_normal,oral_scc,0.9993372559547424
+Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma/brain_glioma_4252.jpg,image_024251,brain_glioma,brain_menin,0.9992806315422058
+Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca/lung_aca_2225.jpg,image_092224,lung_aca,lung_scc,0.9987009763717651
+Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca/lung_aca_0306.jpg,image_090305,lung_aca,lung_scc,0.998323380947113
+Multi Cancer/Multi Cancer/Breast Cancer/breast_malignant/breast_malignant_3650.jpg,image_043649,breast_malignant,breast_benign,0.9966872334480286
+Multi Cancer/Multi Cancer/Kidney Cancer/kidney_normal/kidney_normal_2683.jpg,image_072652,kidney_normal,kidney_tumor,0.9942690134048462

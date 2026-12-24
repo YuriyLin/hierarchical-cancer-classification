@@ -1,0 +1,512 @@
+[
+  {
+    "a": "Multi Cancer/Multi Cancer/ALL/all_pro/all_pro_2619.jpg",
+    "b": "Multi Cancer/Multi Cancer/ALL/all_pro/all_pro_4584.jpg",
+    "distance": 0,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma/brain_glioma_0442.jpg",
+    "b": "Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma/brain_glioma_3977.jpg",
+    "distance": 2,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Breast Cancer/breast_malignant/breast_malignant_0342.jpg",
+    "b": "Multi Cancer/Multi Cancer/Breast Cancer/breast_malignant/breast_malignant_0343.jpg",
+    "distance": 0,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Cervical Cancer/cervix_dyk/cervix_dyk_0144.jpg",
+    "b": "Multi Cancer/Multi Cancer/Cervical Cancer/cervix_dyk/cervix_dyk_0688.jpg",
+    "distance": 2,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Cervical Cancer/cervix_dyk/cervix_dyk_0029.jpg",
+    "b": "Multi Cancer/Multi Cancer/Cervical Cancer/cervix_dyk/cervix_dyk_2642.jpg",
+    "distance": 2,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Cervical Cancer/cervix_dyk/cervix_dyk_0622.jpg",
+    "b": "Multi Cancer/Multi Cancer/Cervical Cancer/cervix_dyk/cervix_dyk_2693.jpg",
+    "distance": 4,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Cervical Cancer/cervix_dyk/cervix_dyk_2513.jpg",
+    "b": "Multi Cancer/Multi Cancer/Cervical Cancer/cervix_dyk/cervix_dyk_3296.jpg",
+    "distance": 4,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Cervical Cancer/cervix_koc/cervix_koc_1531.jpg",
+    "b": "Multi Cancer/Multi Cancer/Cervical Cancer/cervix_koc/cervix_koc_2136.jpg",
+    "distance": 4,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Cervical Cancer/cervix_koc/cervix_koc_2726.jpg",
+    "b": "Multi Cancer/Multi Cancer/Cervical Cancer/cervix_koc/cervix_koc_4619.jpg",
+    "distance": 4,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Cervical Cancer/cervix_koc/cervix_koc_2962.jpg",
+    "b": "Multi Cancer/Multi Cancer/Cervical Cancer/cervix_koc/cervix_koc_4696.jpg",
+    "distance": 4,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Cervical Cancer/cervix_koc/cervix_koc_4685.jpg",
+    "b": "Multi Cancer/Multi Cancer/Cervical Cancer/cervix_koc/cervix_koc_4739.jpg",
+    "distance": 2,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Cervical Cancer/cervix_koc/cervix_koc_4145.jpg",
+    "b": "Multi Cancer/Multi Cancer/Cervical Cancer/cervix_koc/cervix_koc_4804.jpg",
+    "distance": 2,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Cervical Cancer/cervix_mep/cervix_mep_0626.jpg",
+    "b": "Multi Cancer/Multi Cancer/Cervical Cancer/cervix_mep/cervix_mep_3165.jpg",
+    "distance": 4,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Cervical Cancer/cervix_mep/cervix_mep_3141.jpg",
+    "b": "Multi Cancer/Multi Cancer/Cervical Cancer/cervix_mep/cervix_mep_3213.jpg",
+    "distance": 2,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Cervical Cancer/cervix_mep/cervix_mep_0075.jpg",
+    "b": "Multi Cancer/Multi Cancer/Cervical Cancer/cervix_mep/cervix_mep_4723.jpg",
+    "distance": 2,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Cervical Cancer/cervix_pab/cervix_pab_0909.jpg",
+    "b": "Multi Cancer/Multi Cancer/Cervical Cancer/cervix_pab/cervix_pab_1536.jpg",
+    "distance": 2,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Cervical Cancer/cervix_pab/cervix_pab_1316.jpg",
+    "b": "Multi Cancer/Multi Cancer/Cervical Cancer/cervix_pab/cervix_pab_1598.jpg",
+    "distance": 4,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Cervical Cancer/cervix_pab/cervix_pab_0684.jpg",
+    "b": "Multi Cancer/Multi Cancer/Cervical Cancer/cervix_pab/cervix_pab_1811.jpg",
+    "distance": 0,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Cervical Cancer/cervix_pab/cervix_pab_0650.jpg",
+    "b": "Multi Cancer/Multi Cancer/Cervical Cancer/cervix_pab/cervix_pab_1880.jpg",
+    "distance": 4,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Cervical Cancer/cervix_pab/cervix_pab_1810.jpg",
+    "b": "Multi Cancer/Multi Cancer/Cervical Cancer/cervix_pab/cervix_pab_1913.jpg",
+    "distance": 4,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Cervical Cancer/cervix_pab/cervix_pab_0395.jpg",
+    "b": "Multi Cancer/Multi Cancer/Cervical Cancer/cervix_pab/cervix_pab_2022.jpg",
+    "distance": 2,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Cervical Cancer/cervix_pab/cervix_pab_0197.jpg",
+    "b": "Multi Cancer/Multi Cancer/Cervical Cancer/cervix_pab/cervix_pab_2200.jpg",
+    "distance": 2,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Cervical Cancer/cervix_pab/cervix_pab_1407.jpg",
+    "b": "Multi Cancer/Multi Cancer/Cervical Cancer/cervix_pab/cervix_pab_2314.jpg",
+    "distance": 2,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Cervical Cancer/cervix_sfi/cervix_sfi_1595.jpg",
+    "b": "Multi Cancer/Multi Cancer/Cervical Cancer/cervix_sfi/cervix_sfi_2131.jpg",
+    "distance": 4,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Cervical Cancer/cervix_sfi/cervix_sfi_2305.jpg",
+    "b": "Multi Cancer/Multi Cancer/Cervical Cancer/cervix_sfi/cervix_sfi_3105.jpg",
+    "distance": 0,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Cervical Cancer/cervix_sfi/cervix_sfi_0311.jpg",
+    "b": "Multi Cancer/Multi Cancer/Cervical Cancer/cervix_sfi/cervix_sfi_3502.jpg",
+    "distance": 4,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_normal/kidney_normal_0004.jpg",
+    "b": "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_normal/kidney_normal_0005.jpg",
+    "distance": 2,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_normal/kidney_normal_0004.jpg",
+    "b": "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_normal/kidney_normal_0006.jpg",
+    "distance": 4,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_normal/kidney_normal_0005.jpg",
+    "b": "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_normal/kidney_normal_0006.jpg",
+    "distance": 2,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_normal/kidney_normal_0004.jpg",
+    "b": "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_normal/kidney_normal_0007.jpg",
+    "distance": 4,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_normal/kidney_normal_0005.jpg",
+    "b": "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_normal/kidney_normal_0007.jpg",
+    "distance": 2,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_normal/kidney_normal_0006.jpg",
+    "b": "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_normal/kidney_normal_0007.jpg",
+    "distance": 0,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_normal/kidney_normal_0004.jpg",
+    "b": "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_normal/kidney_normal_0008.jpg",
+    "distance": 4,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_normal/kidney_normal_0005.jpg",
+    "b": "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_normal/kidney_normal_0008.jpg",
+    "distance": 2,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_tumor/kidney_tumor_0404.jpg",
+    "b": "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_tumor/kidney_tumor_0782.jpg",
+    "distance": 4,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_tumor/kidney_tumor_1304.jpg",
+    "b": "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_tumor/kidney_tumor_1656.jpg",
+    "distance": 0,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_tumor/kidney_tumor_0818.jpg",
+    "b": "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_tumor/kidney_tumor_2753.jpg",
+    "distance": 2,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_tumor/kidney_tumor_0839.jpg",
+    "b": "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_tumor/kidney_tumor_3005.jpg",
+    "distance": 2,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_tumor/kidney_tumor_2263.jpg",
+    "b": "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_tumor/kidney_tumor_3637.jpg",
+    "distance": 2,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_tumor/kidney_tumor_2418.jpg",
+    "b": "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_tumor/kidney_tumor_4023.jpg",
+    "distance": 4,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_tumor/kidney_tumor_0370.jpg",
+    "b": "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_tumor/kidney_tumor_4707.jpg",
+    "distance": 2,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_tumor/kidney_tumor_0004.jpg",
+    "b": "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_tumor/kidney_tumor_4861.jpg",
+    "distance": 2,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/colon_aca/colon_aca_0147.jpg",
+    "b": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/colon_aca/colon_aca_0341.jpg",
+    "distance": 0,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/colon_aca/colon_aca_0081.jpg",
+    "b": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/colon_aca/colon_aca_0478.jpg",
+    "distance": 0,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/colon_aca/colon_aca_0434.jpg",
+    "b": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/colon_aca/colon_aca_0500.jpg",
+    "distance": 0,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/colon_aca/colon_aca_0051.jpg",
+    "b": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/colon_aca/colon_aca_0505.jpg",
+    "distance": 0,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/colon_aca/colon_aca_0052.jpg",
+    "b": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/colon_aca/colon_aca_0506.jpg",
+    "distance": 0,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/colon_aca/colon_aca_0131.jpg",
+    "b": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/colon_aca/colon_aca_0521.jpg",
+    "distance": 0,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/colon_aca/colon_aca_0377.jpg",
+    "b": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/colon_aca/colon_aca_0577.jpg",
+    "distance": 2,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/colon_aca/colon_aca_0340.jpg",
+    "b": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/colon_aca/colon_aca_0586.jpg",
+    "distance": 0,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/colon_bnt/colon_bnt_0028.jpg",
+    "b": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/colon_bnt/colon_bnt_0083.jpg",
+    "distance": 0,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/colon_bnt/colon_bnt_0213.jpg",
+    "b": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/colon_bnt/colon_bnt_0225.jpg",
+    "distance": 0,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/colon_bnt/colon_bnt_0028.jpg",
+    "b": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/colon_bnt/colon_bnt_0333.jpg",
+    "distance": 0,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/colon_bnt/colon_bnt_0303.jpg",
+    "b": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/colon_bnt/colon_bnt_0366.jpg",
+    "distance": 0,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/colon_bnt/colon_bnt_0266.jpg",
+    "b": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/colon_bnt/colon_bnt_0396.jpg",
+    "distance": 2,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/colon_bnt/colon_bnt_0368.jpg",
+    "b": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/colon_bnt/colon_bnt_0434.jpg",
+    "distance": 0,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/colon_bnt/colon_bnt_0284.jpg",
+    "b": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/colon_bnt/colon_bnt_0474.jpg",
+    "distance": 0,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/colon_bnt/colon_bnt_0294.jpg",
+    "b": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/colon_bnt/colon_bnt_0486.jpg",
+    "distance": 0,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca/lung_aca_0136.jpg",
+    "b": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca/lung_aca_0352.jpg",
+    "distance": 0,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca/lung_aca_0190.jpg",
+    "b": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca/lung_aca_0448.jpg",
+    "distance": 0,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca/lung_aca_0435.jpg",
+    "b": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca/lung_aca_0455.jpg",
+    "distance": 0,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca/lung_aca_0435.jpg",
+    "b": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca/lung_aca_0458.jpg",
+    "distance": 0,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca/lung_aca_0528.jpg",
+    "b": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca/lung_aca_0529.jpg",
+    "distance": 0,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca/lung_aca_0054.jpg",
+    "b": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca/lung_aca_0549.jpg",
+    "distance": 0,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca/lung_aca_0096.jpg",
+    "b": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca/lung_aca_0679.jpg",
+    "distance": 0,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca/lung_aca_0227.jpg",
+    "b": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca/lung_aca_0684.jpg",
+    "distance": 0,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_bnt/lung_bnt_0005.jpg",
+    "b": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_bnt/lung_bnt_0006.jpg",
+    "distance": 0,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_bnt/lung_bnt_0205.jpg",
+    "b": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_bnt/lung_bnt_0206.jpg",
+    "distance": 0,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_bnt/lung_bnt_0143.jpg",
+    "b": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_bnt/lung_bnt_0343.jpg",
+    "distance": 0,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_bnt/lung_bnt_0027.jpg",
+    "b": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_bnt/lung_bnt_0352.jpg",
+    "distance": 0,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_bnt/lung_bnt_0324.jpg",
+    "b": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_bnt/lung_bnt_0375.jpg",
+    "distance": 2,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_bnt/lung_bnt_0364.jpg",
+    "b": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_bnt/lung_bnt_0441.jpg",
+    "distance": 0,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_bnt/lung_bnt_0243.jpg",
+    "b": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_bnt/lung_bnt_0451.jpg",
+    "distance": 0,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_bnt/lung_bnt_0308.jpg",
+    "b": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_bnt/lung_bnt_0459.jpg",
+    "distance": 0,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_scc/lung_scc_0138.jpg",
+    "b": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_scc/lung_scc_0211.jpg",
+    "distance": 0,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_scc/lung_scc_0225.jpg",
+    "b": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_scc/lung_scc_0236.jpg",
+    "distance": 0,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_scc/lung_scc_0052.jpg",
+    "b": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_scc/lung_scc_0252.jpg",
+    "distance": 0,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_scc/lung_scc_0099.jpg",
+    "b": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_scc/lung_scc_0298.jpg",
+    "distance": 0,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_scc/lung_scc_0235.jpg",
+    "b": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_scc/lung_scc_0304.jpg",
+    "distance": 0,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_scc/lung_scc_0319.jpg",
+    "b": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_scc/lung_scc_0336.jpg",
+    "distance": 0,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_scc/lung_scc_0326.jpg",
+    "b": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_scc/lung_scc_0369.jpg",
+    "distance": 0,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_scc/lung_scc_0306.jpg",
+    "b": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_scc/lung_scc_0430.jpg",
+    "distance": 0,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Oral Cancer/oral_normal/oral_normal_0614.jpg",
+    "b": "Multi Cancer/Multi Cancer/Oral Cancer/oral_normal/oral_normal_1351.jpg",
+    "distance": 4,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Oral Cancer/oral_normal/oral_normal_1777.bak.jpg",
+    "b": "Multi Cancer/Multi Cancer/Oral Cancer/oral_normal/oral_normal_1777.jpg",
+    "distance": 0,
+    "same_label": true
+  },
+  {
+    "a": "Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_0645.bak.jpg",
+    "b": "Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_0645.jpg",
+    "distance": 0,
+    "same_label": true
+  }
+]

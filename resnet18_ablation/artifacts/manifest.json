@@ -1,0 +1,207 @@
+{
+  "version": 1,
+  "split_files": [
+    {
+      "file": "full_manifest.json.gz",
+      "target": "data/full_manifest.json",
+      "sha256": "9fdec42adb5492dc466d767adcd7075a0ea94c5acb50424eec2913935de40dbd",
+      "bytes": 107661300,
+      "archive_sha256": "f115c44e68811e93e139fa86d2b2445da0e66a31b0cad1b7e11ab79a56ac9559"
+    },
+    {
+      "file": "sample_manifest.json.gz",
+      "target": "data/sample_manifest.json",
+      "sha256": "296ac447b104aa3d62011021c085111f9cd95d597bd4dd0f5628875fe36d5a4b",
+      "bytes": 152259,
+      "archive_sha256": "3acb02ce0b880d3d618aceb7b6ef4da0b270a4f23770a4f79b72f5ad1a1b259d"
+    }
+  ],
+  "recorded_results": [
+    {
+      "target": "recorded_runs/formal_A/config.json",
+      "sha256": "a2d00b5a997b52adb311b481107d0fcac598cd2f11ff049765d0a05d9d083fb3",
+      "bytes": 588
+    },
+    {
+      "target": "recorded_runs/formal_A/classes.json",
+      "sha256": "d960f271283d312400890f0e31c33d0433743438866c6df27cf05f431468e2c8",
+      "bytes": 1444
+    },
+    {
+      "target": "recorded_runs/formal_A/history.json",
+      "sha256": "2d67de3f1456a5f1f37e6753b3168eda81f646f49aa01b260bca340e4c31d9ca",
+      "bytes": 2489
+    },
+    {
+      "target": "recorded_runs/formal_A/metrics_val.json",
+      "sha256": "e27256ffd121db867d78bfb4f789caf637d5f4a755cda3b59c48c1a065e2f025",
+      "bytes": 121
+    },
+    {
+      "target": "recorded_runs/formal_A/predictions.csv",
+      "sha256": "464855fff0d2dbb4b88db8d98bd1d1b6570e029e85025ec0ca7e77634c9fd6fe",
+      "bytes": 5005058
+    },
+    {
+      "target": "recorded_runs/formal_A/confusion_matrix.csv",
+      "sha256": "c87be2e7c1820065286b55fce99638b4994203072652311ec4c0fc2e32caaf33",
+      "bytes": 1433
+    },
+    {
+      "target": "recorded_runs/formal_A/classification_report.json",
+      "sha256": "484b828f2bdda6ddd3e95ba678e5948588976249da04b31347343ee7d3b98eca",
+      "bytes": 5232
+    },
+    {
+      "target": "recorded_runs/final_test_A/metrics.json",
+      "sha256": "b90242820f2bbc73cad65e9c1ec344369a56d1f4dcf41b425baa564fc41a22b4",
+      "bytes": 319
+    },
+    {
+      "target": "recorded_runs/final_test_A/predictions.csv",
+      "sha256": "7b72ea66b1012177f191bc650779fab6ca5c3dfbc7cc061d970ebeabb2451e94",
+      "bytes": 4967961
+    },
+    {
+      "target": "recorded_runs/final_test_A/confusion_matrix.csv",
+      "sha256": "208dac8d5d1cd47268d4366c75a4cf160556130a1c19ec9c2a47d52e85b5cdaf",
+      "bytes": 1433
+    },
+    {
+      "target": "recorded_runs/final_test_A/classification_report.json",
+      "sha256": "43785c1c31aeca3fa3c381fbe01bddc50e741721e95efcd0c8518ba97df2b2c8",
+      "bytes": 5273
+    },
+    {
+      "target": "recorded_runs/formal_B/config.json",
+      "sha256": "7c9f3cf5647a65f6588e216b603e3d0617eaeccdf325c49cdea54380d136014d",
+      "bytes": 591
+    },
+    {
+      "target": "recorded_runs/formal_B/classes.json",
+      "sha256": "d960f271283d312400890f0e31c33d0433743438866c6df27cf05f431468e2c8",
+      "bytes": 1444
+    },
+    {
+      "target": "recorded_runs/formal_B/history.json",
+      "sha256": "430ddd97f947e380ace14b4dd00dab7a3a7d2d99a09c094353016698185c1e07",
+      "bytes": 2484
+    },
+    {
+      "target": "recorded_runs/formal_B/metrics_val.json",
+      "sha256": "a0ec4707f21f30b7296e76fbf170f2556b04af84ba9dafee48157a3511ef7c40",
+      "bytes": 120
+    },
+    {
+      "target": "recorded_runs/formal_B/predictions.csv",
+      "sha256": "a4f5ecaa86c208e4707f9d8b5b4d2e248bdc3d2489b64d2e8485f0cd43a3e0ff",
+      "bytes": 4807990
+    },
+    {
+      "target": "recorded_runs/formal_B/confusion_matrix.csv",
+      "sha256": "0ec99608633f6c0eb51eb909fe1a605e8f7c5f8cf1fd7d64156e441452fbd0a5",
+      "bytes": 1416
+    },
+    {
+      "target": "recorded_runs/formal_B/classification_report.json",
+      "sha256": "b226339b3556c832eb4d0e07a70bb522ad2b7bfd36d2a3e3488e1611847bb963",
+      "bytes": 4976
+    },
+    {
+      "target": "recorded_runs/final_test_B/metrics.json",
+      "sha256": "8bd7f25afc51501ebd310d7d777d8e6ab68fc1dcaefb588d2c4a1c0f0b2aa702",
+      "bytes": 321
+    },
+    {
+      "target": "recorded_runs/final_test_B/predictions.csv",
+      "sha256": "2561b096f3e8fd87c8e10262643253ef3487144f5ea23bdc031f98a8cf2ec5f2",
+      "bytes": 4770325
+    },
+    {
+      "target": "recorded_runs/final_test_B/confusion_matrix.csv",
+      "sha256": "57a9d703c48cef5ba72f34ca73459689c9818c29349be978474249fe2f86c34a",
+      "bytes": 1413
+    },
+    {
+      "target": "recorded_runs/final_test_B/classification_report.json",
+      "sha256": "924dea8f74351c78de24c3b01ec69cb89651925e994c542a38352f6c793fbf60",
+      "bytes": 4995
+    },
+    {
+      "target": "recorded_runs/formal_C/config.json",
+      "sha256": "39434e509f6e12e254b940f68af836d852a03a6affa5a9021096cc11b527dc89",
+      "bytes": 591
+    },
+    {
+      "target": "recorded_runs/formal_C/classes.json",
+      "sha256": "d960f271283d312400890f0e31c33d0433743438866c6df27cf05f431468e2c8",
+      "bytes": 1444
+    },
+    {
+      "target": "recorded_runs/formal_C/history.json",
+      "sha256": "e2f2484b59f59c3d46d86a810895b83a246d0b911c707bafb7513350dd8c901f",
+      "bytes": 2480
+    },
+    {
+      "target": "recorded_runs/formal_C/metrics_val.json",
+      "sha256": "c7d9e8877ed92983af7ab5c2d68dbea62369d19c11ee06c701679784570bfb3e",
+      "bytes": 118
+    },
+    {
+      "target": "recorded_runs/formal_C/predictions.csv",
+      "sha256": "f697fdc4a48f179531d4582e8b8a4c8febe5d2d63052e3ff5f3eca4a38508d24",
+      "bytes": 4824010
+    },
+    {
+      "target": "recorded_runs/formal_C/confusion_matrix.csv",
+      "sha256": "0ea49272477fcc28565adfa00727d95dbd265cd0588eb87de00c6aeb158eddd3",
+      "bytes": 1412
+    },
+    {
+      "target": "recorded_runs/formal_C/classification_report.json",
+      "sha256": "3a01ca6573173fd89ea8ad3acaa9a6da0fb45c6289be95308dd34bfa95937d33",
+      "bytes": 4789
+    },
+    {
+      "target": "recorded_runs/final_test_C/metrics.json",
+      "sha256": "648814aebe2ce5b70e2c003dafeaf8f6f05bc0c74ec19add96de0e5fa35d701a",
+      "bytes": 319
+    },
+    {
+      "target": "recorded_runs/final_test_C/predictions.csv",
+      "sha256": "72bc0f168109394a525c68c44750b84cf95af934d1b50783180cb485b02768ed",
+      "bytes": 4784937
+    },
+    {
+      "target": "recorded_runs/final_test_C/confusion_matrix.csv",
+      "sha256": "b41e7a47873c73117fddcbdd1cfde199745b07ae0c68702102201cb55b3d46f5",
+      "bytes": 1411
+    },
+    {
+      "target": "recorded_runs/final_test_C/classification_report.json",
+      "sha256": "e324234324697a17d1a3be384698c5ebee93a48575c1ecc292a2d6c2dfcca56b",
+      "bytes": 4824
+    },
+    {
+      "target": "recorded_runs/training_status.json",
+      "sha256": "1f5c0b052bd6c55537af19eea8030ed04375ee5b78345e108894d80c8a46c287",
+      "bytes": 342
+    },
+    {
+      "target": "recorded_runs/evaluation_status.json",
+      "sha256": "2b7574e0c5d8ad9ecd450684559ea7a83088a74698524d42bc4f541eb5e96f70",
+      "bytes": 245
+    }
+  ],
+  "results_archive": {
+    "file": "recorded_results.tar.gz",
+    "sha256": "17901a30ca81209d352be89c237a8af5ab61addd9e2011082783ca98e977a711",
+    "bytes": 1506887
+  },
+  "excluded": [
+    "dataset images",
+    "model checkpoint binaries",
+    "virtual environments",
+    "credentials"
+  ]
+}

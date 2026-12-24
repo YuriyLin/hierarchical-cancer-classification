@@ -1,0 +1,29 @@
+{
+  "experiment": "C",
+  "epochs": 1,
+  "complete_training_partition": true,
+  "complete_validation_partition": true,
+  "device": "mps",
+  "batch_size": 16,
+  "manifest_sha256": "9fdec42adb5492dc466d767adcd7075a0ea94c5acb50424eec2913935de40dbd",
+  "timing_and_metrics": {
+    "epoch": 1,
+    "seconds": 1003.1810014999937,
+    "train_seconds": 880.477537333034,
+    "val_seconds": 122.70346416695975,
+    "train_images_per_second": 88.215765543853,
+    "train": {
+      "loss": 0.24212816150321634,
+      "accuracy": 0.9128643526624781,
+      "macro_f1": 0.9128603955773144,
+      "samples": 77672
+    },
+    "val": {
+      "loss": 0.08873362842261351,
+      "accuracy": 0.9697763528307789,
+      "macro_f1": 0.9699403492599555,
+      "samples": 25576
+    }
+  },
+  "excludes": "initial integrity verification, checkpoint export, repeated validation and plots"
+}

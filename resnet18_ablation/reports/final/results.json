@@ -1,0 +1,514 @@
+{
+  "created_at": "2026-12-14T16:54:24.241913+08:00",
+  "manifest_sha256": "9fdec42adb5492dc466d767adcd7075a0ea94c5acb50424eec2913935de40dbd",
+  "selected_before_test": "B",
+  "comparison": [
+    {
+      "experiment": "A",
+      "best_epoch": 4,
+      "val_accuracy": 0.9315373787926181,
+      "val_macro_f1": 0.9305957169326194,
+      "test_accuracy": 0.934485609669672,
+      "test_macro_f1": 0.9335783597953137,
+      "test_images": 25399,
+      "test_errors": 1664,
+      "train_val_seconds_5_epochs": 2549.651467542164
+    },
+    {
+      "experiment": "B",
+      "best_epoch": 4,
+      "val_accuracy": 0.9836174538629966,
+      "val_macro_f1": 0.9834552516141866,
+      "test_accuracy": 0.9862986731761093,
+      "test_macro_f1": 0.9858614142282851,
+      "test_images": 25399,
+      "test_errors": 348,
+      "train_val_seconds_5_epochs": 4381.5804919599905
+    },
+    {
+      "experiment": "C",
+      "best_epoch": 4,
+      "val_accuracy": 0.9813106036909602,
+      "val_macro_f1": 0.981105921194168,
+      "test_accuracy": 0.984723808023938,
+      "test_macro_f1": 0.9848163219033348,
+      "test_images": 25399,
+      "test_errors": 388,
+      "train_val_seconds_5_epochs": 4553.749826873129
+    }
+  ],
+  "errors": {
+    "A": {
+      "top_confusions": [
+        {
+          "true": "oral_scc",
+          "predicted": "oral_normal",
+          "count": 481,
+          "true_class_fraction": 0.48148148148148145
+        },
+        {
+          "true": "lymph_mcl",
+          "predicted": "lymph_cll",
+          "count": 155,
+          "true_class_fraction": 0.15531062124248496
+        },
+        {
+          "true": "lymph_fl",
+          "predicted": "lymph_cll",
+          "count": 94,
+          "true_class_fraction": 0.09437751004016064
+        },
+        {
+          "true": "lymph_mcl",
+          "predicted": "lymph_fl",
+          "count": 92,
+          "true_class_fraction": 0.09218436873747494
+        },
+        {
+          "true": "kidney_normal",
+          "predicted": "kidney_tumor",
+          "count": 78,
+          "true_class_fraction": 0.1093969144460028
+        },
+        {
+          "true": "brain_tumor",
+          "predicted": "brain_menin",
+          "count": 61,
+          "true_class_fraction": 0.06118355065195587
+        },
+        {
+          "true": "lung_aca",
+          "predicted": "lung_scc",
+          "count": 60,
+          "true_class_fraction": 0.06362672322375397
+        },
+        {
+          "true": "lymph_cll",
+          "predicted": "lymph_fl",
+          "count": 60,
+          "true_class_fraction": 0.06006006006006006
+        },
+        {
+          "true": "lymph_fl",
+          "predicted": "lymph_mcl",
+          "count": 55,
+          "true_class_fraction": 0.055220883534136546
+        },
+        {
+          "true": "brain_menin",
+          "predicted": "brain_tumor",
+          "count": 44,
+          "true_class_fraction": 0.044132397191574725
+        }
+      ],
+      "cross_source_family_errors": 33,
+      "within_source_family_errors": 1631,
+      "examples": [
+        {
+          "path": "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_normal/kidney_normal_2742.jpg",
+          "group": "image_072727",
+          "true": "kidney_normal",
+          "predicted": "kidney_tumor",
+          "confidence": 0.9997733235359192
+        },
+        {
+          "path": "Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_2817.jpg",
+          "group": "image_127818",
+          "true": "oral_scc",
+          "predicted": "oral_normal",
+          "confidence": 0.9996732473373413
+        },
+        {
+          "path": "Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor/brain_tumor_2550.jpg",
+          "group": "image_032549",
+          "true": "brain_tumor",
+          "predicted": "brain_menin",
+          "confidence": 0.9990928173065186
+        },
+        {
+          "path": "Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_3388.jpg",
+          "group": "image_128389",
+          "true": "oral_scc",
+          "predicted": "oral_normal",
+          "confidence": 0.9990798234939575
+        },
+        {
+          "path": "Multi Cancer/Multi Cancer/Cervical Cancer/cervix_mep/cervix_mep_4658.jpg",
+          "group": "image_059657",
+          "true": "cervix_mep",
+          "predicted": "cervix_koc",
+          "confidence": 0.9989579916000366
+        },
+        {
+          "path": "Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_3862.jpg",
+          "group": "image_028861",
+          "true": "brain_menin",
+          "predicted": "brain_glioma",
+          "confidence": 0.9986529350280762
+        },
+        {
+          "path": "Multi Cancer/Multi Cancer/Lymphoma/lymph_mcl/lymph_mcl_1745.jpg",
+          "group": "image_116744",
+          "true": "lymph_mcl",
+          "predicted": "lymph_fl",
+          "confidence": 0.9974049925804138
+        },
+        {
+          "path": "Multi Cancer/Multi Cancer/Cervical Cancer/cervix_koc/cervix_koc_0381.jpg",
+          "group": "image_050380",
+          "true": "cervix_koc",
+          "predicted": "cervix_mep",
+          "confidence": 0.9973151087760925
+        },
+        {
+          "path": "Multi Cancer/Multi Cancer/Lymphoma/lymph_mcl/lymph_mcl_4393.jpg",
+          "group": "image_119392",
+          "true": "lymph_mcl",
+          "predicted": "lymph_cll",
+          "confidence": 0.9965489506721497
+        },
+        {
+          "path": "Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_3211.jpg",
+          "group": "image_028210",
+          "true": "brain_menin",
+          "predicted": "brain_glioma",
+          "confidence": 0.9965251088142395
+        },
+        {
+          "path": "Multi Cancer/Multi Cancer/Cervical Cancer/cervix_mep/cervix_mep_4229.jpg",
+          "group": "image_059228",
+          "true": "cervix_mep",
+          "predicted": "cervix_koc",
+          "confidence": 0.9962034821510315
+        },
+        {
+          "path": "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_normal/kidney_normal_0303.jpg",
+          "group": "image_070261",
+          "true": "kidney_normal",
+          "predicted": "kidney_tumor",
+          "confidence": 0.9961929321289062
+        }
+      ]
+    },
+    "B": {
+      "top_confusions": [
+        {
+          "true": "kidney_normal",
+          "predicted": "kidney_tumor",
+          "count": 76,
+          "true_class_fraction": 0.10659186535764376
+        },
+        {
+          "true": "oral_normal",
+          "predicted": "oral_scc",
+          "count": 67,
+          "true_class_fraction": 0.06706706706706707
+        },
+        {
+          "true": "oral_scc",
+          "predicted": "oral_normal",
+          "count": 52,
+          "true_class_fraction": 0.05205205205205205
+        },
+        {
+          "true": "cervix_mep",
+          "predicted": "cervix_koc",
+          "count": 25,
+          "true_class_fraction": 0.025025025025025027
+        },
+        {
+          "true": "lung_aca",
+          "predicted": "lung_scc",
+          "count": 25,
+          "true_class_fraction": 0.026511134676564158
+        },
+        {
+          "true": "breast_malignant",
+          "predicted": "breast_benign",
+          "count": 16,
+          "true_class_fraction": 0.016016016016016016
+        },
+        {
+          "true": "brain_menin",
+          "predicted": "brain_glioma",
+          "count": 13,
+          "true_class_fraction": 0.013039117352056168
+        },
+        {
+          "true": "cervix_mep",
+          "predicted": "cervix_dyk",
+          "count": 13,
+          "true_class_fraction": 0.013013013013013013
+        },
+        {
+          "true": "brain_menin",
+          "predicted": "brain_tumor",
+          "count": 10,
+          "true_class_fraction": 0.010030090270812437
+        },
+        {
+          "true": "brain_glioma",
+          "predicted": "brain_tumor",
+          "count": 7,
+          "true_class_fraction": 0.007007007007007007
+        }
+      ],
+      "cross_source_family_errors": 15,
+      "within_source_family_errors": 333,
+      "examples": [
+        {
+          "path": "Multi Cancer/Multi Cancer/Cervical Cancer/cervix_mep/cervix_mep_4296.jpg",
+          "group": "image_059295",
+          "true": "cervix_mep",
+          "predicted": "cervix_dyk",
+          "confidence": 0.9999723434448242
+        },
+        {
+          "path": "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_normal/kidney_normal_2195.jpg",
+          "group": "image_072174",
+          "true": "kidney_normal",
+          "predicted": "kidney_tumor",
+          "confidence": 0.9999576807022095
+        },
+        {
+          "path": "Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_1347.jpg",
+          "group": "image_026346",
+          "true": "brain_menin",
+          "predicted": "brain_tumor",
+          "confidence": 0.999854326248169
+        },
+        {
+          "path": "Multi Cancer/Multi Cancer/Oral Cancer/oral_normal/oral_normal_3234.jpg",
+          "group": "image_123234",
+          "true": "oral_normal",
+          "predicted": "oral_scc",
+          "confidence": 0.9997169375419617
+        },
+        {
+          "path": "Multi Cancer/Multi Cancer/Cervical Cancer/cervix_mep/cervix_mep_4695.jpg",
+          "group": "image_059694",
+          "true": "cervix_mep",
+          "predicted": "cervix_koc",
+          "confidence": 0.9993894100189209
+        },
+        {
+          "path": "Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma/brain_glioma_3567.jpg",
+          "group": "image_023566",
+          "true": "brain_glioma",
+          "predicted": "brain_tumor",
+          "confidence": 0.9993489384651184
+        },
+        {
+          "path": "Multi Cancer/Multi Cancer/Oral Cancer/oral_normal/oral_normal_3570.jpg",
+          "group": "image_123570",
+          "true": "oral_normal",
+          "predicted": "oral_scc",
+          "confidence": 0.9993372559547424
+        },
+        {
+          "path": "Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma/brain_glioma_4252.jpg",
+          "group": "image_024251",
+          "true": "brain_glioma",
+          "predicted": "brain_menin",
+          "confidence": 0.9992806315422058
+        },
+        {
+          "path": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca/lung_aca_2225.jpg",
+          "group": "image_092224",
+          "true": "lung_aca",
+          "predicted": "lung_scc",
+          "confidence": 0.9987009763717651
+        },
+        {
+          "path": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca/lung_aca_0306.jpg",
+          "group": "image_090305",
+          "true": "lung_aca",
+          "predicted": "lung_scc",
+          "confidence": 0.998323380947113
+        },
+        {
+          "path": "Multi Cancer/Multi Cancer/Breast Cancer/breast_malignant/breast_malignant_3650.jpg",
+          "group": "image_043649",
+          "true": "breast_malignant",
+          "predicted": "breast_benign",
+          "confidence": 0.9966872334480286
+        },
+        {
+          "path": "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_normal/kidney_normal_2683.jpg",
+          "group": "image_072652",
+          "true": "kidney_normal",
+          "predicted": "kidney_tumor",
+          "confidence": 0.9942690134048462
+        }
+      ]
+    },
+    "C": {
+      "top_confusions": [
+        {
+          "true": "oral_scc",
+          "predicted": "oral_normal",
+          "count": 96,
+          "true_class_fraction": 0.0960960960960961
+        },
+        {
+          "true": "brain_menin",
+          "predicted": "brain_glioma",
+          "count": 95,
+          "true_class_fraction": 0.09528585757271815
+        },
+        {
+          "true": "brain_menin",
+          "predicted": "brain_tumor",
+          "count": 58,
+          "true_class_fraction": 0.058174523570712136
+        },
+        {
+          "true": "lymph_cll",
+          "predicted": "lymph_mcl",
+          "count": 41,
+          "true_class_fraction": 0.04104104104104104
+        },
+        {
+          "true": "lung_aca",
+          "predicted": "lung_scc",
+          "count": 35,
+          "true_class_fraction": 0.03711558854718982
+        },
+        {
+          "true": "oral_normal",
+          "predicted": "oral_scc",
+          "count": 25,
+          "true_class_fraction": 0.025025025025025027
+        },
+        {
+          "true": "breast_benign",
+          "predicted": "breast_malignant",
+          "count": 10,
+          "true_class_fraction": 0.01002004008016032
+        },
+        {
+          "true": "breast_benign",
+          "predicted": "oral_scc",
+          "count": 5,
+          "true_class_fraction": 0.00501002004008016
+        },
+        {
+          "true": "all_early",
+          "predicted": "all_benign",
+          "count": 3,
+          "true_class_fraction": 0.0030120481927710845
+        },
+        {
+          "true": "brain_tumor",
+          "predicted": "brain_glioma",
+          "count": 3,
+          "true_class_fraction": 0.003009027081243731
+        }
+      ],
+      "cross_source_family_errors": 11,
+      "within_source_family_errors": 377,
+      "examples": [
+        {
+          "path": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca/lung_aca_0218.jpg",
+          "group": "image_090217",
+          "true": "lung_aca",
+          "predicted": "lung_scc",
+          "confidence": 0.9999783039093018
+        },
+        {
+          "path": "Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_3195.jpg",
+          "group": "image_028194",
+          "true": "brain_menin",
+          "predicted": "brain_tumor",
+          "confidence": 0.9999569654464722
+        },
+        {
+          "path": "Multi Cancer/Multi Cancer/Breast Cancer/breast_benign/breast_benign_1542.jpg",
+          "group": "image_036541",
+          "true": "breast_benign",
+          "predicted": "breast_malignant",
+          "confidence": 0.9999555349349976
+        },
+        {
+          "path": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca/lung_aca_4963.jpg",
+          "group": "image_093049",
+          "true": "lung_aca",
+          "predicted": "lung_scc",
+          "confidence": 0.9999064207077026
+        },
+        {
+          "path": "Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_4691.jpg",
+          "group": "image_029690",
+          "true": "brain_menin",
+          "predicted": "brain_tumor",
+          "confidence": 0.9990593791007996
+        },
+        {
+          "path": "Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_1655.jpg",
+          "group": "image_126656",
+          "true": "oral_scc",
+          "predicted": "oral_normal",
+          "confidence": 0.9980277419090271
+        },
+        {
+          "path": "Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_1756.jpg",
+          "group": "image_126757",
+          "true": "oral_scc",
+          "predicted": "oral_normal",
+          "confidence": 0.9964981079101562
+        },
+        {
+          "path": "Multi Cancer/Multi Cancer/Oral Cancer/oral_normal/oral_normal_4338.jpg",
+          "group": "image_124338",
+          "true": "oral_normal",
+          "predicted": "oral_scc",
+          "confidence": 0.9899232983589172
+        },
+        {
+          "path": "Multi Cancer/Multi Cancer/Breast Cancer/breast_benign/breast_benign_1221.jpg",
+          "group": "image_036220",
+          "true": "breast_benign",
+          "predicted": "lymph_mcl",
+          "confidence": 0.9872373342514038
+        },
+        {
+          "path": "Multi Cancer/Multi Cancer/Cervical Cancer/cervix_dyk/cervix_dyk_2078.jpg",
+          "group": "image_047077",
+          "true": "cervix_dyk",
+          "predicted": "cervix_mep",
+          "confidence": 0.960655927658081
+        },
+        {
+          "path": "Multi Cancer/Multi Cancer/Oral Cancer/oral_normal/oral_normal_4376.jpg",
+          "group": "image_124376",
+          "true": "oral_normal",
+          "predicted": "oral_scc",
+          "confidence": 0.9576021432876587
+        },
+        {
+          "path": "Multi Cancer/Multi Cancer/Lymphoma/lymph_cll/lymph_cll_1048.jpg",
+          "group": "image_106047",
+          "true": "lymph_cll",
+          "predicted": "lymph_mcl",
+          "confidence": 0.8958688974380493
+        }
+      ]
+    }
+  },
+  "B_C_paired_counts": {
+    "both_correct": 24766,
+    "only_B_correct": 285,
+    "only_C_correct": 245,
+    "both_wrong": 103
+  },
+  "checks": [
+    "complete same 25399 test paths, no duplicate predictions",
+    "complete same 25576 validation paths",
+    "truth matches manifest",
+    "checkpoint and manifest SHA256 match pre-test selection",
+    "metrics recomputed from predictions",
+    "confusion counts match predictions",
+    "manifest image groups do not cross splits"
+  ],
+  "patient_leakage_excluded": false
+}
