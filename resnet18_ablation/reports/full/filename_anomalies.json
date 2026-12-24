@@ -1,0 +1,16 @@
+[
+  {
+    "path": "Multi Cancer/Multi Cancer/Oral Cancer/oral_normal/oral_normal_1777.bak.jpg",
+    "original": "Multi Cancer/Multi Cancer/Oral Cancer/oral_normal/oral_normal_1777.jpg",
+    "same_group": true,
+    "split": "train",
+    "original_split": "train"
+  },
+  {
+    "path": "Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_0645.bak.jpg",
+    "original": "Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_0645.jpg",
+    "same_group": true,
+    "split": "train",
+    "original_split": "train"
+  }
+]

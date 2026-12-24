@@ -1,0 +1,9 @@
+{
+  "requirements-lock.txt": "7c716bd9e70d202b19ebb04225655f07794655c20e0964c8c98c0bb0e3aa06bd",
+  "src/multicancer/train.py": "94d37ec6d39cb43a002a1de9d89e5f298fc7a4d5b29755a2d83224617dd1a0ff",
+  "src/multicancer/data.py": "e461ecdf1da5d1a47f01f800b0ebb22af5b3eea743e456bdda0cd159f5fcae1e",
+  "scripts/audit_full.py": "810de5b0abb0b4cd661c36976ed87082ab31f8f0a19cec36214141357ca5443b",
+  "scripts/profile_ab.py": "6181b2b790a4782bc03cae710434f477d46cd6c4b2118aaf3fbd250d08c90d05",
+  "scripts/plan_and_run.py": "8816f81011246ee59db3b770fe8b533503283c997c8cacc1b1a25415b1672d5a",
+  "scripts/run_full_queue.py": "942fd55e99120174c41855a2bd20fb33c4f0bbf33c0757eae98c37a4af00d95e"
+}

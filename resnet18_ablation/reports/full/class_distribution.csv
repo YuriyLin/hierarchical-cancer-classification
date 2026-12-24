@@ -1,0 +1,27 @@
+label,original,kept,corrupt,conflicting_label_quarantine,exact_duplicates_removed,image_groups
+Multi Cancer/Multi Cancer/ALL/all_benign,5000,5000,0,0,0,5000
+Multi Cancer/Multi Cancer/ALL/all_early,5000,5000,0,0,0,5000
+Multi Cancer/Multi Cancer/ALL/all_pre,5000,5000,0,0,0,5000
+Multi Cancer/Multi Cancer/ALL/all_pro,5000,5000,0,0,0,4999
+Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,5000,5000,0,0,0,4999
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,5000,5000,0,0,0,5000
+Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor,5000,5000,0,0,0,5000
+Multi Cancer/Multi Cancer/Breast Cancer/breast_benign,5000,5000,0,0,0,5000
+Multi Cancer/Multi Cancer/Breast Cancer/breast_malignant,5000,5000,0,0,0,4999
+Multi Cancer/Multi Cancer/Cervical Cancer/cervix_dyk,5000,5000,0,0,0,4996
+Multi Cancer/Multi Cancer/Cervical Cancer/cervix_koc,5000,5000,0,0,0,4995
+Multi Cancer/Multi Cancer/Cervical Cancer/cervix_mep,5000,5000,0,0,0,4997
+Multi Cancer/Multi Cancer/Cervical Cancer/cervix_pab,5000,5000,0,0,0,4979
+Multi Cancer/Multi Cancer/Cervical Cancer/cervix_sfi,5000,5000,0,0,0,4997
+Multi Cancer/Multi Cancer/Kidney Cancer/kidney_normal,5000,4925,0,0,75,88
+Multi Cancer/Multi Cancer/Kidney Cancer/kidney_tumor,5000,5000,0,0,0,4991
+Multi Cancer/Multi Cancer/Lung and Colon Cancer/colon_aca,5000,4753,0,0,247,4105
+Multi Cancer/Multi Cancer/Lung and Colon Cancer/colon_bnt,5000,4772,0,0,228,4149
+Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca,5000,4727,0,0,273,4106
+Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_bnt,5000,4744,0,0,256,4141
+Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_scc,5000,4724,0,0,276,4098
+Multi Cancer/Multi Cancer/Lymphoma/lymph_cll,5000,5000,0,0,0,5000
+Multi Cancer/Multi Cancer/Lymphoma/lymph_fl,5000,5000,0,0,0,5000
+Multi Cancer/Multi Cancer/Lymphoma/lymph_mcl,5000,5000,0,0,0,5000
+Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,5001,5001,0,0,0,4999
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,5001,5001,0,0,0,5000

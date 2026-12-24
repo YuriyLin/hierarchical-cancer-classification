@@ -1,0 +1,485 @@
+{
+  "original_images": 130002,
+  "corrupt_images": 0,
+  "conflicting_pixel_hashes": 0,
+  "byte_duplicate_images_before_quarantine": 1355,
+  "generic_serial_filenames": 130000,
+  "conflicting_label_images_quarantined": 0,
+  "exact_duplicates_removed": 1355,
+  "retained_images": 128647,
+  "image_groups": 120638,
+  "non_singleton_groups": 3040,
+  "verified_near_links": 28695,
+  "phash_radius": 4,
+  "d4_transformations": 8,
+  "candidates_rejected_cross_source": 189,
+  "candidates_rejected_correlation": 39312,
+  "verification": {
+    "same_source_family": true,
+    "global_correlation": 0.98,
+    "foreground_correlation": 0.95
+  },
+  "largest_groups": [
+    {
+      "group": "image_073668",
+      "size": 179,
+      "labels": {
+        "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_normal": 179
+      }
+    },
+    {
+      "group": "image_070474",
+      "size": 164,
+      "labels": {
+        "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_normal": 164
+      }
+    },
+    {
+      "group": "image_072811",
+      "size": 154,
+      "labels": {
+        "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_normal": 154
+      }
+    },
+    {
+      "group": "image_074686",
+      "size": 147,
+      "labels": {
+        "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_normal": 147
+      }
+    },
+    {
+      "group": "image_072199",
+      "size": 139,
+      "labels": {
+        "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_normal": 139
+      }
+    },
+    {
+      "group": "image_073047",
+      "size": 136,
+      "labels": {
+        "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_normal": 136
+      }
+    },
+    {
+      "group": "image_074849",
+      "size": 136,
+      "labels": {
+        "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_normal": 136
+      }
+    },
+    {
+      "group": "image_071489",
+      "size": 135,
+      "labels": {
+        "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_normal": 135
+      }
+    },
+    {
+      "group": "image_071423",
+      "size": 133,
+      "labels": {
+        "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_normal": 133
+      }
+    },
+    {
+      "group": "image_071932",
+      "size": 130,
+      "labels": {
+        "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_normal": 130
+      }
+    },
+    {
+      "group": "image_072426",
+      "size": 128,
+      "labels": {
+        "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_normal": 128
+      }
+    },
+    {
+      "group": "image_070000",
+      "size": 125,
+      "labels": {
+        "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_normal": 125
+      }
+    },
+    {
+      "group": "image_071742",
+      "size": 123,
+      "labels": {
+        "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_normal": 123
+      }
+    },
+    {
+      "group": "image_074118",
+      "size": 108,
+      "labels": {
+        "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_normal": 108
+      }
+    },
+    {
+      "group": "image_073283",
+      "size": 107,
+      "labels": {
+        "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_normal": 107
+      }
+    },
+    {
+      "group": "image_070290",
+      "size": 102,
+      "labels": {
+        "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_normal": 102
+      }
+    },
+    {
+      "group": "image_074238",
+      "size": 102,
+      "labels": {
+        "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_normal": 102
+      }
+    },
+    {
+      "group": "image_070305",
+      "size": 98,
+      "labels": {
+        "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_normal": 98
+      }
+    },
+    {
+      "group": "image_074578",
+      "size": 97,
+      "labels": {
+        "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_normal": 97
+      }
+    },
+    {
+      "group": "image_071639",
+      "size": 93,
+      "labels": {
+        "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_normal": 93
+      }
+    },
+    {
+      "group": "image_073866",
+      "size": 93,
+      "labels": {
+        "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_normal": 93
+      }
+    },
+    {
+      "group": "image_071070",
+      "size": 90,
+      "labels": {
+        "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_normal": 90
+      }
+    },
+    {
+      "group": "image_074351",
+      "size": 86,
+      "labels": {
+        "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_normal": 86
+      }
+    },
+    {
+      "group": "image_071243",
+      "size": 84,
+      "labels": {
+        "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_normal": 84
+      }
+    },
+    {
+      "group": "image_073562",
+      "size": 80,
+      "labels": {
+        "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_normal": 80
+      }
+    },
+    {
+      "group": "image_071399",
+      "size": 76,
+      "labels": {
+        "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_normal": 76
+      }
+    },
+    {
+      "group": "image_072569",
+      "size": 76,
+      "labels": {
+        "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_normal": 76
+      }
+    },
+    {
+      "group": "image_072727",
+      "size": 76,
+      "labels": {
+        "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_normal": 76
+      }
+    },
+    {
+      "group": "image_070655",
+      "size": 75,
+      "labels": {
+        "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_normal": 75
+      }
+    },
+    {
+      "group": "image_070083",
+      "size": 70,
+      "labels": {
+        "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_normal": 70
+      }
+    }
+  ],
+  "dimensions": {
+    "512x512": 129999,
+    "640x640": 3
+  },
+  "modes": {
+    "RGB": 130002
+  },
+  "patient_metadata_available": false,
+  "patient_leakage_excluded": false,
+  "limitations": [
+    "pHash can miss arbitrary affine/crop/brightness augmentation derivatives.",
+    "Renamed filenames do not preserve original image or patient IDs.",
+    "Image-derived groups are similarity candidates, not verified biological identities.",
+    "Correlation verification reduces false matches but can miss more transformed derivatives."
+  ],
+  "classes": [
+    {
+      "label": "Multi Cancer/Multi Cancer/ALL/all_benign",
+      "original": 5000,
+      "kept": 5000,
+      "corrupt": 0,
+      "conflicting_label_quarantine": 0,
+      "exact_duplicates_removed": 0,
+      "image_groups": 5000
+    },
+    {
+      "label": "Multi Cancer/Multi Cancer/ALL/all_early",
+      "original": 5000,
+      "kept": 5000,
+      "corrupt": 0,
+      "conflicting_label_quarantine": 0,
+      "exact_duplicates_removed": 0,
+      "image_groups": 5000
+    },
+    {
+      "label": "Multi Cancer/Multi Cancer/ALL/all_pre",
+      "original": 5000,
+      "kept": 5000,
+      "corrupt": 0,
+      "conflicting_label_quarantine": 0,
+      "exact_duplicates_removed": 0,
+      "image_groups": 5000
+    },
+    {
+      "label": "Multi Cancer/Multi Cancer/ALL/all_pro",
+      "original": 5000,
+      "kept": 5000,
+      "corrupt": 0,
+      "conflicting_label_quarantine": 0,
+      "exact_duplicates_removed": 0,
+      "image_groups": 4999
+    },
+    {
+      "label": "Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma",
+      "original": 5000,
+      "kept": 5000,
+      "corrupt": 0,
+      "conflicting_label_quarantine": 0,
+      "exact_duplicates_removed": 0,
+      "image_groups": 4999
+    },
+    {
+      "label": "Multi Cancer/Multi Cancer/Brain Cancer/brain_menin",
+      "original": 5000,
+      "kept": 5000,
+      "corrupt": 0,
+      "conflicting_label_quarantine": 0,
+      "exact_duplicates_removed": 0,
+      "image_groups": 5000
+    },
+    {
+      "label": "Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor",
+      "original": 5000,
+      "kept": 5000,
+      "corrupt": 0,
+      "conflicting_label_quarantine": 0,
+      "exact_duplicates_removed": 0,
+      "image_groups": 5000
+    },
+    {
+      "label": "Multi Cancer/Multi Cancer/Breast Cancer/breast_benign",
+      "original": 5000,
+      "kept": 5000,
+      "corrupt": 0,
+      "conflicting_label_quarantine": 0,
+      "exact_duplicates_removed": 0,
+      "image_groups": 5000
+    },
+    {
+      "label": "Multi Cancer/Multi Cancer/Breast Cancer/breast_malignant",
+      "original": 5000,
+      "kept": 5000,
+      "corrupt": 0,
+      "conflicting_label_quarantine": 0,
+      "exact_duplicates_removed": 0,
+      "image_groups": 4999
+    },
+    {
+      "label": "Multi Cancer/Multi Cancer/Cervical Cancer/cervix_dyk",
+      "original": 5000,
+      "kept": 5000,
+      "corrupt": 0,
+      "conflicting_label_quarantine": 0,
+      "exact_duplicates_removed": 0,
+      "image_groups": 4996
+    },
+    {
+      "label": "Multi Cancer/Multi Cancer/Cervical Cancer/cervix_koc",
+      "original": 5000,
+      "kept": 5000,
+      "corrupt": 0,
+      "conflicting_label_quarantine": 0,
+      "exact_duplicates_removed": 0,
+      "image_groups": 4995
+    },
+    {
+      "label": "Multi Cancer/Multi Cancer/Cervical Cancer/cervix_mep",
+      "original": 5000,
+      "kept": 5000,
+      "corrupt": 0,
+      "conflicting_label_quarantine": 0,
+      "exact_duplicates_removed": 0,
+      "image_groups": 4997
+    },
+    {
+      "label": "Multi Cancer/Multi Cancer/Cervical Cancer/cervix_pab",
+      "original": 5000,
+      "kept": 5000,
+      "corrupt": 0,
+      "conflicting_label_quarantine": 0,
+      "exact_duplicates_removed": 0,
+      "image_groups": 4979
+    },
+    {
+      "label": "Multi Cancer/Multi Cancer/Cervical Cancer/cervix_sfi",
+      "original": 5000,
+      "kept": 5000,
+      "corrupt": 0,
+      "conflicting_label_quarantine": 0,
+      "exact_duplicates_removed": 0,
+      "image_groups": 4997
+    },
+    {
+      "label": "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_normal",
+      "original": 5000,
+      "kept": 4925,
+      "corrupt": 0,
+      "conflicting_label_quarantine": 0,
+      "exact_duplicates_removed": 75,
+      "image_groups": 88
+    },
+    {
+      "label": "Multi Cancer/Multi Cancer/Kidney Cancer/kidney_tumor",
+      "original": 5000,
+      "kept": 5000,
+      "corrupt": 0,
+      "conflicting_label_quarantine": 0,
+      "exact_duplicates_removed": 0,
+      "image_groups": 4991
+    },
+    {
+      "label": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/colon_aca",
+      "original": 5000,
+      "kept": 4753,
+      "corrupt": 0,
+      "conflicting_label_quarantine": 0,
+      "exact_duplicates_removed": 247,
+      "image_groups": 4105
+    },
+    {
+      "label": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/colon_bnt",
+      "original": 5000,
+      "kept": 4772,
+      "corrupt": 0,
+      "conflicting_label_quarantine": 0,
+      "exact_duplicates_removed": 228,
+      "image_groups": 4149
+    },
+    {
+      "label": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca",
+      "original": 5000,
+      "kept": 4727,
+      "corrupt": 0,
+      "conflicting_label_quarantine": 0,
+      "exact_duplicates_removed": 273,
+      "image_groups": 4106
+    },
+    {
+      "label": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_bnt",
+      "original": 5000,
+      "kept": 4744,
+      "corrupt": 0,
+      "conflicting_label_quarantine": 0,
+      "exact_duplicates_removed": 256,
+      "image_groups": 4141
+    },
+    {
+      "label": "Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_scc",
+      "original": 5000,
+      "kept": 4724,
+      "corrupt": 0,
+      "conflicting_label_quarantine": 0,
+      "exact_duplicates_removed": 276,
+      "image_groups": 4098
+    },
+    {
+      "label": "Multi Cancer/Multi Cancer/Lymphoma/lymph_cll",
+      "original": 5000,
+      "kept": 5000,
+      "corrupt": 0,
+      "conflicting_label_quarantine": 0,
+      "exact_duplicates_removed": 0,
+      "image_groups": 5000
+    },
+    {
+      "label": "Multi Cancer/Multi Cancer/Lymphoma/lymph_fl",
+      "original": 5000,
+      "kept": 5000,
+      "corrupt": 0,
+      "conflicting_label_quarantine": 0,
+      "exact_duplicates_removed": 0,
+      "image_groups": 5000
+    },
+    {
+      "label": "Multi Cancer/Multi Cancer/Lymphoma/lymph_mcl",
+      "original": 5000,
+      "kept": 5000,
+      "corrupt": 0,
+      "conflicting_label_quarantine": 0,
+      "exact_duplicates_removed": 0,
+      "image_groups": 5000
+    },
+    {
+      "label": "Multi Cancer/Multi Cancer/Oral Cancer/oral_normal",
+      "original": 5001,
+      "kept": 5001,
+      "corrupt": 0,
+      "conflicting_label_quarantine": 0,
+      "exact_duplicates_removed": 0,
+      "image_groups": 4999
+    },
+    {
+      "label": "Multi Cancer/Multi Cancer/Oral Cancer/oral_scc",
+      "original": 5001,
+      "kept": 5001,
+      "corrupt": 0,
+      "conflicting_label_quarantine": 0,
+      "exact_duplicates_removed": 0,
+      "image_groups": 5000
+    }
+  ]
+}

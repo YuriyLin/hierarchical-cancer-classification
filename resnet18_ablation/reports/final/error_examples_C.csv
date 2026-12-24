@@ -1,0 +1,13 @@
+path,group,true,predicted,confidence
+Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca/lung_aca_0218.jpg,image_090217,lung_aca,lung_scc,0.9999783039093018
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_3195.jpg,image_028194,brain_menin,brain_tumor,0.9999569654464722
+Multi Cancer/Multi Cancer/Breast Cancer/breast_benign/breast_benign_1542.jpg,image_036541,breast_benign,breast_malignant,0.9999555349349976
+Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca/lung_aca_4963.jpg,image_093049,lung_aca,lung_scc,0.9999064207077026
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_4691.jpg,image_029690,brain_menin,brain_tumor,0.9990593791007996
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_1655.jpg,image_126656,oral_scc,oral_normal,0.9980277419090271
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_1756.jpg,image_126757,oral_scc,oral_normal,0.9964981079101562
+Multi Cancer/Multi Cancer/Oral Cancer/oral_normal/oral_normal_4338.jpg,image_124338,oral_normal,oral_scc,0.9899232983589172
+Multi Cancer/Multi Cancer/Breast Cancer/breast_benign/breast_benign_1221.jpg,image_036220,breast_benign,lymph_mcl,0.9872373342514038
+Multi Cancer/Multi Cancer/Cervical Cancer/cervix_dyk/cervix_dyk_2078.jpg,image_047077,cervix_dyk,cervix_mep,0.960655927658081
+Multi Cancer/Multi Cancer/Oral Cancer/oral_normal/oral_normal_4376.jpg,image_124376,oral_normal,oral_scc,0.9576021432876587
+Multi Cancer/Multi Cancer/Lymphoma/lymph_cll/lymph_cll_1048.jpg,image_106047,lymph_cll,lymph_mcl,0.8958688974380493

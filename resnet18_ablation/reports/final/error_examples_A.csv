@@ -1,0 +1,13 @@
+path,group,true,predicted,confidence
+Multi Cancer/Multi Cancer/Kidney Cancer/kidney_normal/kidney_normal_2742.jpg,image_072727,kidney_normal,kidney_tumor,0.9997733235359192
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_2817.jpg,image_127818,oral_scc,oral_normal,0.9996732473373413
+Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor/brain_tumor_2550.jpg,image_032549,brain_tumor,brain_menin,0.9990928173065186
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_3388.jpg,image_128389,oral_scc,oral_normal,0.9990798234939575
+Multi Cancer/Multi Cancer/Cervical Cancer/cervix_mep/cervix_mep_4658.jpg,image_059657,cervix_mep,cervix_koc,0.9989579916000366
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_3862.jpg,image_028861,brain_menin,brain_glioma,0.9986529350280762
+Multi Cancer/Multi Cancer/Lymphoma/lymph_mcl/lymph_mcl_1745.jpg,image_116744,lymph_mcl,lymph_fl,0.9974049925804138
+Multi Cancer/Multi Cancer/Cervical Cancer/cervix_koc/cervix_koc_0381.jpg,image_050380,cervix_koc,cervix_mep,0.9973151087760925
+Multi Cancer/Multi Cancer/Lymphoma/lymph_mcl/lymph_mcl_4393.jpg,image_119392,lymph_mcl,lymph_cll,0.9965489506721497
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_3211.jpg,image_028210,brain_menin,brain_glioma,0.9965251088142395
+Multi Cancer/Multi Cancer/Cervical Cancer/cervix_mep/cervix_mep_4229.jpg,image_059228,cervix_mep,cervix_koc,0.9962034821510315
+Multi Cancer/Multi Cancer/Kidney Cancer/kidney_normal/kidney_normal_0303.jpg,image_070261,kidney_normal,kidney_tumor,0.9961929321289062

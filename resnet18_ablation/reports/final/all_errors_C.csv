@@ -1,0 +1,389 @@
+path,true,predicted,confidence,correct
+Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca/lung_aca_0218.jpg,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_scc,0.9999783039093018,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_3195.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor,0.9999569654464722,False
+Multi Cancer/Multi Cancer/Breast Cancer/breast_benign/breast_benign_1542.jpg,Multi Cancer/Multi Cancer/Breast Cancer/breast_benign,Multi Cancer/Multi Cancer/Breast Cancer/breast_malignant,0.9999555349349976,False
+Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca/lung_aca_4963.jpg,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_scc,0.9999064207077026,False
+Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca/lung_aca_1419.jpg,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_scc,0.9999041557312012,False
+Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca/lung_aca_1682.jpg,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_scc,0.9998646974563599,False
+Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca/lung_aca_2922.jpg,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_scc,0.9998107552528381,False
+Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca/lung_aca_0276.jpg,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_scc,0.9996901750564575,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_4691.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor,0.9990593791007996,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_4332.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor,0.9988999366760254,False
+Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca/lung_aca_3471.jpg,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_scc,0.9988377690315247,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_1655.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.9980277419090271,False
+Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca/lung_aca_0477.jpg,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_scc,0.9979866743087769,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_1169.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.9977405071258545,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_2517.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.9970558881759644,False
+Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca/lung_aca_3940.jpg,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_scc,0.9969723224639893,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_2317.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor,0.9969283938407898,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_1756.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.9964981079101562,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_4240.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor,0.9959812164306641,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_2177.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor,0.9959149956703186,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_1470.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.9956984519958496,False
+Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca/lung_aca_1432.jpg,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_scc,0.9947757720947266,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_2422.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.9944193959236145,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_0731.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor,0.9942321181297302,False
+Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca/lung_aca_0674.jpg,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_scc,0.9940552711486816,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_1924.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.9937811493873596,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_1450.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor,0.9907655715942383,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_1053.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.9904728531837463,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_normal/oral_normal_4338.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,0.9899232983589172,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_3236.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor,0.9894502758979797,False
+Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca/lung_aca_2936.jpg,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_scc,0.9891786575317383,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_4322.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor,0.9885231852531433,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_3630.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.987246036529541,False
+Multi Cancer/Multi Cancer/Breast Cancer/breast_benign/breast_benign_1221.jpg,Multi Cancer/Multi Cancer/Breast Cancer/breast_benign,Multi Cancer/Multi Cancer/Lymphoma/lymph_mcl,0.9872373342514038,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_2369.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.9872148036956787,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_4096.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor,0.986818790435791,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_3211.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.9867649078369141,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_4757.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.9863858222961426,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_0245.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor,0.9863216280937195,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_0136.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.985230028629303,False
+Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca/lung_aca_3058.jpg,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_scc,0.9846758246421814,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_1542.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor,0.9840838313102722,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_2144.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.9828684329986572,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_3138.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor,0.9819028377532959,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_0287.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor,0.9809002876281738,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_1596.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.9801810383796692,False
+Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca/lung_aca_3050.jpg,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_scc,0.9800169467926025,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_1435.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.9769202470779419,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_3738.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.9769024848937988,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_3542.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor,0.9766259789466858,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_2755.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor,0.9751415252685547,False
+Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca/lung_aca_2917.jpg,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_scc,0.974790096282959,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_0057.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.9745752811431885,False
+Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca/lung_aca_1383.jpg,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_scc,0.9715313911437988,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_1275.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.9712347388267517,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_1780.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.9696995615959167,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_0519.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.965286135673523,False
+Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca/lung_aca_0536.jpg,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_scc,0.9645122289657593,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_1455.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor,0.962590217590332,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_3370.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.9613257050514221,False
+Multi Cancer/Multi Cancer/Cervical Cancer/cervix_dyk/cervix_dyk_2078.jpg,Multi Cancer/Multi Cancer/Cervical Cancer/cervix_dyk,Multi Cancer/Multi Cancer/Cervical Cancer/cervix_mep,0.960655927658081,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_normal/oral_normal_4376.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,0.9576021432876587,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_3259.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.957516074180603,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_normal/oral_normal_1587.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,0.9568539261817932,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_0394.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.954529345035553,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_2773.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.9544340968132019,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_3372.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.9529588222503662,False
+Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca/lung_aca_1866.jpg,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_scc,0.9527689218521118,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_4845.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.9523519277572632,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_3976.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.9520326256752014,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_0102.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor,0.9512190818786621,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_1585.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.9511812329292297,False
+Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca/lung_aca_2056.jpg,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_scc,0.9492784738540649,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_0575.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.9479296803474426,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_0953.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.9444854259490967,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_4666.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.9429579973220825,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_3034.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor,0.9428201913833618,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_3176.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.9417457580566406,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_3826.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.9410889148712158,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_0586.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.9410816431045532,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_3325.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.9389755129814148,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_3577.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor,0.9383036494255066,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_1893.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.9373589754104614,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_4650.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.9368931651115417,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_1629.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.9365553259849548,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_0729.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.9287443161010742,False
+Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca/lung_aca_2376.jpg,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_scc,0.9284195899963379,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_2078.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor,0.9265598654747009,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_1423.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.9245529770851135,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_normal/oral_normal_4663.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,0.9235566854476929,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_4302.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.9208550453186035,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_3862.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.9191392660140991,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_0453.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor,0.9172806143760681,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_2194.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.9124209880828857,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_normal/oral_normal_4902.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,0.9099910855293274,False
+Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca/lung_aca_4075.jpg,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_scc,0.909798800945282,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_3701.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor,0.9093837738037109,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_4034.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.9078552722930908,False
+Multi Cancer/Multi Cancer/Breast Cancer/breast_benign/breast_benign_4063.jpg,Multi Cancer/Multi Cancer/Breast Cancer/breast_benign,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,0.9074801802635193,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_2418.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.907258152961731,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_1744.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.9048215746879578,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_2515.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.9016866087913513,False
+Multi Cancer/Multi Cancer/Lymphoma/lymph_cll/lymph_cll_1048.jpg,Multi Cancer/Multi Cancer/Lymphoma/lymph_cll,Multi Cancer/Multi Cancer/Lymphoma/lymph_mcl,0.8958688974380493,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_3354.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.8942334055900574,False
+Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca/lung_aca_3198.jpg,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_scc,0.8908374905586243,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_2028.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.8893823623657227,False
+Multi Cancer/Multi Cancer/Breast Cancer/breast_benign/breast_benign_1980.jpg,Multi Cancer/Multi Cancer/Breast Cancer/breast_benign,Multi Cancer/Multi Cancer/Breast Cancer/breast_malignant,0.8875440359115601,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_1040.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.8843522071838379,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_3123.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.8836239576339722,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_4256.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.8835535645484924,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_2570.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.8824190497398376,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_4030.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.8823127746582031,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_normal/oral_normal_2282.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,0.8809844255447388,False
+Multi Cancer/Multi Cancer/Lymphoma/lymph_fl/lymph_fl_4133.jpg,Multi Cancer/Multi Cancer/Lymphoma/lymph_fl,Multi Cancer/Multi Cancer/Lymphoma/lymph_mcl,0.8789128661155701,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_4059.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.8762611150741577,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_2763.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.8762436509132385,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_2924.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.8762151002883911,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_2505.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.8737339973449707,False
+Multi Cancer/Multi Cancer/Breast Cancer/breast_benign/breast_benign_2199.jpg,Multi Cancer/Multi Cancer/Breast Cancer/breast_benign,Multi Cancer/Multi Cancer/Breast Cancer/breast_malignant,0.8728345632553101,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_4482.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor,0.8663014769554138,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_1890.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.865115225315094,False
+Multi Cancer/Multi Cancer/Lymphoma/lymph_cll/lymph_cll_3458.jpg,Multi Cancer/Multi Cancer/Lymphoma/lymph_cll,Multi Cancer/Multi Cancer/Lymphoma/lymph_mcl,0.8641864657402039,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_3503.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor,0.8623053431510925,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_4692.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.8610972762107849,False
+Multi Cancer/Multi Cancer/Lymphoma/lymph_cll/lymph_cll_1138.jpg,Multi Cancer/Multi Cancer/Lymphoma/lymph_cll,Multi Cancer/Multi Cancer/Lymphoma/lymph_mcl,0.8601118326187134,False
+Multi Cancer/Multi Cancer/Lymphoma/lymph_cll/lymph_cll_2136.jpg,Multi Cancer/Multi Cancer/Lymphoma/lymph_cll,Multi Cancer/Multi Cancer/Lymphoma/lymph_mcl,0.8581922054290771,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_normal/oral_normal_1346.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,0.8528012633323669,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor/brain_tumor_1109.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.850414514541626,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_4106.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.8495007753372192,False
+Multi Cancer/Multi Cancer/Cervical Cancer/cervix_koc/cervix_koc_1882.jpg,Multi Cancer/Multi Cancer/Cervical Cancer/cervix_koc,Multi Cancer/Multi Cancer/Cervical Cancer/cervix_mep,0.8486881256103516,False
+Multi Cancer/Multi Cancer/Lymphoma/lymph_cll/lymph_cll_0945.jpg,Multi Cancer/Multi Cancer/Lymphoma/lymph_cll,Multi Cancer/Multi Cancer/Lymphoma/lymph_mcl,0.8457239270210266,False
+Multi Cancer/Multi Cancer/Lymphoma/lymph_cll/lymph_cll_4375.jpg,Multi Cancer/Multi Cancer/Lymphoma/lymph_cll,Multi Cancer/Multi Cancer/Lymphoma/lymph_mcl,0.8409066200256348,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_1883.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.8391498923301697,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_4139.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.8363103270530701,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_1142.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.8342208862304688,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_4376.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.8335162997245789,False
+Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca/lung_aca_2225.jpg,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_scc,0.8328402638435364,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_2092.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.8295096755027771,False
+Multi Cancer/Multi Cancer/Breast Cancer/breast_benign/breast_benign_2003.jpg,Multi Cancer/Multi Cancer/Breast Cancer/breast_benign,Multi Cancer/Multi Cancer/Lymphoma/lymph_fl,0.8294264674186707,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_1475.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.8278815150260925,False
+Multi Cancer/Multi Cancer/Breast Cancer/breast_benign/breast_benign_3685.jpg,Multi Cancer/Multi Cancer/Breast Cancer/breast_benign,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,0.8250756859779358,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_4376.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.8228505849838257,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_normal/oral_normal_1567.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,0.8223556280136108,False
+Multi Cancer/Multi Cancer/Lymphoma/lymph_cll/lymph_cll_0637.jpg,Multi Cancer/Multi Cancer/Lymphoma/lymph_cll,Multi Cancer/Multi Cancer/Lymphoma/lymph_mcl,0.8199204206466675,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_4400.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.8173776865005493,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_normal/oral_normal_3516.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,0.8173604011535645,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_3373.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.8173291683197021,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_0672.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor,0.816313624382019,False
+Multi Cancer/Multi Cancer/Lymphoma/lymph_cll/lymph_cll_2784.jpg,Multi Cancer/Multi Cancer/Lymphoma/lymph_cll,Multi Cancer/Multi Cancer/Lymphoma/lymph_mcl,0.8158000111579895,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_2353.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.8151567578315735,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_0468.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor,0.8126580119132996,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_1608.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor,0.8121616244316101,False
+Multi Cancer/Multi Cancer/Breast Cancer/breast_benign/breast_benign_4964.jpg,Multi Cancer/Multi Cancer/Breast Cancer/breast_benign,Multi Cancer/Multi Cancer/Breast Cancer/breast_malignant,0.8105965852737427,False
+Multi Cancer/Multi Cancer/Breast Cancer/breast_benign/breast_benign_3647.jpg,Multi Cancer/Multi Cancer/Breast Cancer/breast_benign,Multi Cancer/Multi Cancer/Breast Cancer/breast_malignant,0.8104658722877502,False
+Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca/lung_aca_4412.jpg,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_scc,0.8095620274543762,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_2788.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.8093297481536865,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_3554.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.807711660861969,False
+Multi Cancer/Multi Cancer/Kidney Cancer/kidney_normal/kidney_normal_2195.jpg,Multi Cancer/Multi Cancer/Kidney Cancer/kidney_normal,Multi Cancer/Multi Cancer/Kidney Cancer/kidney_tumor,0.8070546388626099,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_1347.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor,0.8039674758911133,False
+Multi Cancer/Multi Cancer/Lymphoma/lymph_cll/lymph_cll_1064.jpg,Multi Cancer/Multi Cancer/Lymphoma/lymph_cll,Multi Cancer/Multi Cancer/Lymphoma/lymph_mcl,0.8028247952461243,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_normal/oral_normal_0325.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,0.80142742395401,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_2578.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.7996286749839783,False
+Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca/lung_aca_0868.jpg,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_scc,0.7980914115905762,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_0910.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.797624409198761,False
+Multi Cancer/Multi Cancer/Lymphoma/lymph_cll/lymph_cll_1639.jpg,Multi Cancer/Multi Cancer/Lymphoma/lymph_cll,Multi Cancer/Multi Cancer/Lymphoma/lymph_mcl,0.7962427139282227,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_3914.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor,0.789182722568512,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_3928.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.7881055474281311,False
+Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca/lung_aca_2074.jpg,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_scc,0.7850682139396667,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_0826.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.7844167351722717,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_0622.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor,0.782216489315033,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_4729.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.7796769142150879,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_0315.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor,0.7770550847053528,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_3053.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.775363564491272,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_2065.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.7749434113502502,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_3227.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.77303546667099,False
+Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca/lung_aca_0594.jpg,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_scc,0.7718395590782166,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_2850.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor,0.7699678540229797,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_1133.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.7698148488998413,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_4243.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor,0.7688471674919128,False
+Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca/lung_aca_0537.jpg,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_scc,0.7680949568748474,False
+Multi Cancer/Multi Cancer/ALL/all_early/all_early_1804.jpg,Multi Cancer/Multi Cancer/ALL/all_early,Multi Cancer/Multi Cancer/ALL/all_benign,0.7680456042289734,False
+Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca/lung_aca_0623.jpg,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_scc,0.7660464644432068,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_1966.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.7658055424690247,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_1530.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.7642701268196106,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_2823.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor,0.7609955072402954,False
+Multi Cancer/Multi Cancer/Lymphoma/lymph_cll/lymph_cll_2976.jpg,Multi Cancer/Multi Cancer/Lymphoma/lymph_cll,Multi Cancer/Multi Cancer/Lymphoma/lymph_mcl,0.7606155872344971,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_0180.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.7593230605125427,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_normal/oral_normal_0617.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,0.7541542649269104,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_1870.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.7540930509567261,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_0169.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor,0.7526237368583679,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_2816.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.7503765225410461,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_4412.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.7501699328422546,False
+Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca/lung_aca_0708.jpg,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_scc,0.7495405077934265,False
+Multi Cancer/Multi Cancer/Breast Cancer/breast_benign/breast_benign_4601.jpg,Multi Cancer/Multi Cancer/Breast Cancer/breast_benign,Multi Cancer/Multi Cancer/Lymphoma/lymph_cll,0.745989978313446,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_3074.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.7459682822227478,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_2330.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.7455214858055115,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_3788.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.7451229691505432,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_2421.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.7379673719406128,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_3942.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.7376049757003784,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_4204.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.7359279990196228,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_3632.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor,0.7339842319488525,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_3926.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.7331010699272156,False
+Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca/lung_aca_0164.jpg,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_scc,0.7324129343032837,False
+Multi Cancer/Multi Cancer/Breast Cancer/breast_benign/breast_benign_1374.jpg,Multi Cancer/Multi Cancer/Breast Cancer/breast_benign,Multi Cancer/Multi Cancer/Breast Cancer/breast_malignant,0.732081949710846,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_3103.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.7312766909599304,False
+Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca/lung_aca_2666.jpg,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_scc,0.731235682964325,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_1900.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.7283543944358826,False
+Multi Cancer/Multi Cancer/Lymphoma/lymph_cll/lymph_cll_3590.jpg,Multi Cancer/Multi Cancer/Lymphoma/lymph_cll,Multi Cancer/Multi Cancer/Lymphoma/lymph_mcl,0.7219129800796509,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_1355.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.721493661403656,False
+Multi Cancer/Multi Cancer/Lymphoma/lymph_cll/lymph_cll_3208.jpg,Multi Cancer/Multi Cancer/Lymphoma/lymph_cll,Multi Cancer/Multi Cancer/Lymphoma/lymph_mcl,0.718337893486023,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_1371.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor,0.7182342410087585,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_normal/oral_normal_0889.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,0.7121912837028503,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_3042.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.7119824290275574,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_4048.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.7112426161766052,False
+Multi Cancer/Multi Cancer/Lymphoma/lymph_cll/lymph_cll_1110.jpg,Multi Cancer/Multi Cancer/Lymphoma/lymph_cll,Multi Cancer/Multi Cancer/Lymphoma/lymph_mcl,0.709108293056488,False
+Multi Cancer/Multi Cancer/Lymphoma/lymph_cll/lymph_cll_4062.jpg,Multi Cancer/Multi Cancer/Lymphoma/lymph_cll,Multi Cancer/Multi Cancer/Lymphoma/lymph_mcl,0.7076354622840881,False
+Multi Cancer/Multi Cancer/Breast Cancer/breast_benign/breast_benign_3491.jpg,Multi Cancer/Multi Cancer/Breast Cancer/breast_benign,Multi Cancer/Multi Cancer/Breast Cancer/breast_malignant,0.7059962749481201,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_0812.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor,0.7035394906997681,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_2189.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.7027086019515991,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_1641.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.7021057605743408,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_4035.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.7020787000656128,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_2270.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.7020103335380554,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_3046.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.7006264925003052,False
+Multi Cancer/Multi Cancer/Breast Cancer/breast_benign/breast_benign_1481.jpg,Multi Cancer/Multi Cancer/Breast Cancer/breast_benign,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.6999420523643494,False
+Multi Cancer/Multi Cancer/Lymphoma/lymph_cll/lymph_cll_0366.jpg,Multi Cancer/Multi Cancer/Lymphoma/lymph_cll,Multi Cancer/Multi Cancer/Lymphoma/lymph_mcl,0.6997236013412476,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_3947.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.6992431282997131,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_normal/oral_normal_0765.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,0.6979332566261292,False
+Multi Cancer/Multi Cancer/Breast Cancer/breast_benign/breast_benign_3407.jpg,Multi Cancer/Multi Cancer/Breast Cancer/breast_benign,Multi Cancer/Multi Cancer/Breast Cancer/breast_malignant,0.6970546841621399,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_3831.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor,0.6955391764640808,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_2886.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.6951907873153687,False
+Multi Cancer/Multi Cancer/Lymphoma/lymph_cll/lymph_cll_2140.jpg,Multi Cancer/Multi Cancer/Lymphoma/lymph_cll,Multi Cancer/Multi Cancer/Lymphoma/lymph_mcl,0.694378674030304,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_0502.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.6938371062278748,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_4978.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.6915887594223022,False
+Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca/lung_aca_0122.jpg,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_scc,0.6902865767478943,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_3050.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.6864209175109863,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_0025.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.6855766773223877,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_1053.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.685485303401947,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_4555.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.6849532723426819,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_normal/oral_normal_4247.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,0.6844406723976135,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_3439.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.681198000907898,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_2806.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.6806367039680481,False
+Multi Cancer/Multi Cancer/Lymphoma/lymph_cll/lymph_cll_1179.jpg,Multi Cancer/Multi Cancer/Lymphoma/lymph_cll,Multi Cancer/Multi Cancer/Lymphoma/lymph_mcl,0.6748933792114258,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_normal/oral_normal_0736.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,0.6747654676437378,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_3201.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.6693117022514343,False
+Multi Cancer/Multi Cancer/Lymphoma/lymph_cll/lymph_cll_4381.jpg,Multi Cancer/Multi Cancer/Lymphoma/lymph_cll,Multi Cancer/Multi Cancer/Lymphoma/lymph_mcl,0.6667572855949402,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor/brain_tumor_3925.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.6649551391601562,False
+Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca/lung_aca_4668.jpg,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_scc,0.6639828085899353,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_1320.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.663689136505127,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_1905.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.6628780961036682,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_1944.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.6611994504928589,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_0927.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.6588466167449951,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_3687.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.6581847667694092,False
+Multi Cancer/Multi Cancer/Lymphoma/lymph_cll/lymph_cll_1439.jpg,Multi Cancer/Multi Cancer/Lymphoma/lymph_cll,Multi Cancer/Multi Cancer/Lymphoma/lymph_mcl,0.6559869647026062,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_normal/oral_normal_2176.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,0.6559514403343201,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_3671.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.6542750000953674,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_2934.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.6530196666717529,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_2357.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.6515596508979797,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_1621.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.650398850440979,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_2566.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.6500298380851746,False
+Multi Cancer/Multi Cancer/Lymphoma/lymph_cll/lymph_cll_4241.jpg,Multi Cancer/Multi Cancer/Lymphoma/lymph_cll,Multi Cancer/Multi Cancer/Lymphoma/lymph_mcl,0.6499847173690796,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_2763.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.6492615342140198,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_0407.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.6486189961433411,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_1455.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.6480920314788818,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_3183.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor,0.6480624079704285,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_3129.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.6469436883926392,False
+Multi Cancer/Multi Cancer/Lymphoma/lymph_cll/lymph_cll_2596.jpg,Multi Cancer/Multi Cancer/Lymphoma/lymph_cll,Multi Cancer/Multi Cancer/Lymphoma/lymph_mcl,0.6459153294563293,False
+Multi Cancer/Multi Cancer/Breast Cancer/breast_benign/breast_benign_4793.jpg,Multi Cancer/Multi Cancer/Breast Cancer/breast_benign,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,0.6442645788192749,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_4080.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.6418967247009277,False
+Multi Cancer/Multi Cancer/Lymphoma/lymph_cll/lymph_cll_1486.jpg,Multi Cancer/Multi Cancer/Lymphoma/lymph_cll,Multi Cancer/Multi Cancer/Lymphoma/lymph_mcl,0.6405777335166931,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_1632.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.6379092335700989,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_0007.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.6377774477005005,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_1367.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.6361529231071472,False
+Multi Cancer/Multi Cancer/Lymphoma/lymph_cll/lymph_cll_0029.jpg,Multi Cancer/Multi Cancer/Lymphoma/lymph_cll,Multi Cancer/Multi Cancer/Lymphoma/lymph_mcl,0.6359419822692871,False
+Multi Cancer/Multi Cancer/Lymphoma/lymph_cll/lymph_cll_2038.jpg,Multi Cancer/Multi Cancer/Lymphoma/lymph_cll,Multi Cancer/Multi Cancer/Lymphoma/lymph_mcl,0.632402777671814,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_2623.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.629548192024231,False
+Multi Cancer/Multi Cancer/Lymphoma/lymph_cll/lymph_cll_3117.jpg,Multi Cancer/Multi Cancer/Lymphoma/lymph_cll,Multi Cancer/Multi Cancer/Lymphoma/lymph_mcl,0.6284205913543701,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_normal/oral_normal_0880.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,0.6273963451385498,False
+Multi Cancer/Multi Cancer/Lymphoma/lymph_cll/lymph_cll_2119.jpg,Multi Cancer/Multi Cancer/Lymphoma/lymph_cll,Multi Cancer/Multi Cancer/Lymphoma/lymph_mcl,0.6262921690940857,False
+Multi Cancer/Multi Cancer/Lymphoma/lymph_cll/lymph_cll_0609.jpg,Multi Cancer/Multi Cancer/Lymphoma/lymph_cll,Multi Cancer/Multi Cancer/Lymphoma/lymph_mcl,0.6260932087898254,False
+Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_bnt/lung_bnt_4077.jpg,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_bnt,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca,0.6245309710502625,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_4365.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.6240869760513306,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_0718.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.6233712434768677,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_1200.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.6184253692626953,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_0434.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.6183845400810242,False
+Multi Cancer/Multi Cancer/Breast Cancer/breast_benign/breast_benign_4219.jpg,Multi Cancer/Multi Cancer/Breast Cancer/breast_benign,Multi Cancer/Multi Cancer/Breast Cancer/breast_malignant,0.6178737878799438,False
+Multi Cancer/Multi Cancer/Lymphoma/lymph_cll/lymph_cll_4291.jpg,Multi Cancer/Multi Cancer/Lymphoma/lymph_cll,Multi Cancer/Multi Cancer/Lymphoma/lymph_mcl,0.6129462718963623,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_0049.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.6118282675743103,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_4716.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor,0.6106584668159485,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_4605.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor,0.6076697707176208,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_0765.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.6070816516876221,False
+Multi Cancer/Multi Cancer/Breast Cancer/breast_benign/breast_benign_2859.jpg,Multi Cancer/Multi Cancer/Breast Cancer/breast_benign,Multi Cancer/Multi Cancer/Lymphoma/lymph_cll,0.6065436005592346,False
+Multi Cancer/Multi Cancer/Lymphoma/lymph_cll/lymph_cll_4161.jpg,Multi Cancer/Multi Cancer/Lymphoma/lymph_cll,Multi Cancer/Multi Cancer/Lymphoma/lymph_mcl,0.6062289476394653,False
+Multi Cancer/Multi Cancer/Lymphoma/lymph_cll/lymph_cll_3866.jpg,Multi Cancer/Multi Cancer/Lymphoma/lymph_cll,Multi Cancer/Multi Cancer/Lymphoma/lymph_mcl,0.6040722131729126,False
+Multi Cancer/Multi Cancer/Kidney Cancer/kidney_normal/kidney_normal_2194.jpg,Multi Cancer/Multi Cancer/Kidney Cancer/kidney_normal,Multi Cancer/Multi Cancer/Kidney Cancer/kidney_tumor,0.6015117168426514,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_0861.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.6011244654655457,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_0193.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.5989217162132263,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_1546.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.597720205783844,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_normal/oral_normal_2035.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,0.5972782969474792,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_3826.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.5961654186248779,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_0167.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor,0.5930230021476746,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_2953.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.5917354226112366,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_4686.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.591556191444397,False
+Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_scc/lung_scc_4041.jpg,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_scc,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca,0.5902900695800781,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_0979.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.5869839191436768,False
+Multi Cancer/Multi Cancer/Lymphoma/lymph_cll/lymph_cll_4480.jpg,Multi Cancer/Multi Cancer/Lymphoma/lymph_cll,Multi Cancer/Multi Cancer/Lymphoma/lymph_mcl,0.586638331413269,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_4190.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.5859588980674744,False
+Multi Cancer/Multi Cancer/Lymphoma/lymph_cll/lymph_cll_1446.jpg,Multi Cancer/Multi Cancer/Lymphoma/lymph_cll,Multi Cancer/Multi Cancer/Lymphoma/lymph_mcl,0.5834250450134277,False
+Multi Cancer/Multi Cancer/Lymphoma/lymph_cll/lymph_cll_2864.jpg,Multi Cancer/Multi Cancer/Lymphoma/lymph_cll,Multi Cancer/Multi Cancer/Lymphoma/lymph_mcl,0.5828543901443481,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_0032.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.5827065706253052,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_2012.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.5824616551399231,False
+Multi Cancer/Multi Cancer/Lymphoma/lymph_cll/lymph_cll_2810.jpg,Multi Cancer/Multi Cancer/Lymphoma/lymph_cll,Multi Cancer/Multi Cancer/Lymphoma/lymph_mcl,0.5823405981063843,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_3989.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.5810510516166687,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_3266.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.5797030925750732,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_1397.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor,0.578212320804596,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_3535.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.5761383771896362,False
+Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_scc/lung_scc_3062.jpg,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_scc,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca,0.5735868811607361,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_normal/oral_normal_4889.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,0.573093593120575,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_2817.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.5723809003829956,False
+Multi Cancer/Multi Cancer/ALL/all_pro/all_pro_1854.jpg,Multi Cancer/Multi Cancer/ALL/all_pro,Multi Cancer/Multi Cancer/ALL/all_benign,0.5719258189201355,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_3974.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.5715113282203674,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_3984.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.5687655210494995,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_4688.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor,0.566882848739624,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_0825.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor,0.5667506456375122,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_2473.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.565613329410553,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_1998.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.564882218837738,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_normal/oral_normal_3532.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,0.562839150428772,False
+Multi Cancer/Multi Cancer/Lymphoma/lymph_cll/lymph_cll_3263.jpg,Multi Cancer/Multi Cancer/Lymphoma/lymph_cll,Multi Cancer/Multi Cancer/Lymphoma/lymph_mcl,0.5628002285957336,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_1944.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.5614522695541382,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_1448.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.5607320666313171,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_0110.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.5584664344787598,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor/brain_tumor_3540.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.5574791431427002,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_4391.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.5563673973083496,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_1010.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.5561603903770447,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_4478.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.5561292767524719,False
+Multi Cancer/Multi Cancer/ALL/all_early/all_early_2758.jpg,Multi Cancer/Multi Cancer/ALL/all_early,Multi Cancer/Multi Cancer/ALL/all_benign,0.5516422390937805,False
+Multi Cancer/Multi Cancer/Breast Cancer/breast_benign/breast_benign_0426.jpg,Multi Cancer/Multi Cancer/Breast Cancer/breast_benign,Multi Cancer/Multi Cancer/Breast Cancer/breast_malignant,0.5516011118888855,False
+Multi Cancer/Multi Cancer/Lymphoma/lymph_cll/lymph_cll_3657.jpg,Multi Cancer/Multi Cancer/Lymphoma/lymph_cll,Multi Cancer/Multi Cancer/Lymphoma/lymph_mcl,0.5487873554229736,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_normal/oral_normal_0120.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,0.5478266477584839,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_4212.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.5454297661781311,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_4758.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.5447836518287659,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_0438.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.5436860918998718,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_0619.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.542510986328125,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_4522.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.5422936081886292,False
+Multi Cancer/Multi Cancer/Lymphoma/lymph_cll/lymph_cll_2392.jpg,Multi Cancer/Multi Cancer/Lymphoma/lymph_cll,Multi Cancer/Multi Cancer/Lymphoma/lymph_mcl,0.5415319204330444,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_4427.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.5413562059402466,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_3388.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.5413498878479004,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_1732.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.5376392006874084,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_2248.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.5375184416770935,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_3450.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.5354680418968201,False
+Multi Cancer/Multi Cancer/ALL/all_early/all_early_3443.jpg,Multi Cancer/Multi Cancer/ALL/all_early,Multi Cancer/Multi Cancer/ALL/all_benign,0.5353914499282837,False
+Multi Cancer/Multi Cancer/Lymphoma/lymph_cll/lymph_cll_1427.jpg,Multi Cancer/Multi Cancer/Lymphoma/lymph_cll,Multi Cancer/Multi Cancer/Lymphoma/lymph_mcl,0.5350267887115479,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_1653.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.5333497524261475,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_1375.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor,0.5326554775238037,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_1414.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.5316089391708374,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_3230.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor,0.5305016040802002,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_normal/oral_normal_3669.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,0.5289585590362549,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_0590.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.5220180749893188,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_2029.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor,0.5191570520401001,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_3787.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.5174335241317749,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_normal/oral_normal_0911.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,0.5172353982925415,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_3052.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.5161739587783813,False
+Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca/lung_aca_3643.jpg,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_scc,0.5152437686920166,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_4917.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor,0.5141730308532715,False
+Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_scc/lung_scc_4542.jpg,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_scc,Multi Cancer/Multi Cancer/Lung and Colon Cancer/lung_aca,0.512802243232727,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_0572.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.5112429857254028,False
+Multi Cancer/Multi Cancer/Lymphoma/lymph_cll/lymph_cll_2016.jpg,Multi Cancer/Multi Cancer/Lymphoma/lymph_cll,Multi Cancer/Multi Cancer/Lymphoma/lymph_mcl,0.5095717310905457,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_0410.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.5080953240394592,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_2780.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.5064296722412109,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_normal/oral_normal_4387.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,0.505513072013855,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_3677.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.5038232803344727,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_3912.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.503817617893219,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_1307.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.5032082200050354,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_1980.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.5025219321250916,False
+Multi Cancer/Multi Cancer/Lymphoma/lymph_cll/lymph_cll_3476.jpg,Multi Cancer/Multi Cancer/Lymphoma/lymph_cll,Multi Cancer/Multi Cancer/Lymphoma/lymph_mcl,0.5017475485801697,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_normal/oral_normal_0356.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,0.5012964010238647,False
+Multi Cancer/Multi Cancer/Oral Cancer/oral_scc/oral_scc_1618.jpg,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,Multi Cancer/Multi Cancer/Oral Cancer/oral_normal,0.500523567199707,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_3941.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor,0.4994727671146393,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_2745.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.4981965124607086,False
+Multi Cancer/Multi Cancer/Breast Cancer/breast_benign/breast_benign_0039.jpg,Multi Cancer/Multi Cancer/Breast Cancer/breast_benign,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,0.49683329463005066,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_4204.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor,0.4937099516391754,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_1584.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor,0.48835381865501404,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_4707.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor,0.46447131037712097,False
+Multi Cancer/Multi Cancer/Breast Cancer/breast_benign/breast_benign_2411.jpg,Multi Cancer/Multi Cancer/Breast Cancer/breast_benign,Multi Cancer/Multi Cancer/Oral Cancer/oral_scc,0.46198707818984985,False
+Multi Cancer/Multi Cancer/Lymphoma/lymph_cll/lymph_cll_4246.jpg,Multi Cancer/Multi Cancer/Lymphoma/lymph_cll,Multi Cancer/Multi Cancer/Lymphoma/lymph_fl,0.4539165794849396,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_1062.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor,0.4527607858181,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_0753.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_tumor,0.4034053683280945,False
+Multi Cancer/Multi Cancer/Brain Cancer/brain_menin/brain_menin_3404.jpg,Multi Cancer/Multi Cancer/Brain Cancer/brain_menin,Multi Cancer/Multi Cancer/Brain Cancer/brain_glioma,0.3560088574886322,False
+Multi Cancer/Multi Cancer/Breast Cancer/breast_benign/breast_benign_1956.jpg,Multi Cancer/Multi Cancer/Breast Cancer/breast_benign,Multi Cancer/Multi Cancer/Cervical Cancer/cervix_koc,0.23191632330417633,False
