@@ -4,7 +4,7 @@ cd "$(dirname "$0")/.."
 export PYTHONPATH="$PWD/src"
 export TORCH_HOME="$PWD/.cache/torch"
 export MPLCONFIGDIR="$PWD/.cache/matplotlib"
-export SSL_CERT_FILE="${SSL_CERT_FILE:-/etc/ssl/cert.pem}"
+if [ -z "${SSL_CERT_FILE:-}" ] && [ -f /etc/ssl/cert.pem ]; then export SSL_CERT_FILE=/etc/ssl/cert.pem; fi
 root="${1:?Usage: bash scripts/run_experiments.sh DATA_ROOT MANIFEST [EPOCHS] [OUTPUT_PREFIX]}"
 manifest="${2:?Manifest is required}"
 epochs="${3:-5}"

@@ -19,23 +19,11 @@ recorded_runs/
 build/
 dist/
 *.log
-.presentation-build/
-.codex-finalizer/
 reports/environment.json
 reports/full/queue_launch.json
 reports/full/formal_status.json
 reports/full/queue_status.json
 reports/full/experiment_plan.json
 reports/final/evaluation_status.json
-CE6146_FinalProject.pdf
-node_modules/
-slides/node_modules
 reports/reproduced/
 reports/re_audit/
-# Local course reference materials
-上課教材/
-報告需求/
-
-# Generated teammate handoff bundles
-exports/
-reports/handoff_demo_check.csv

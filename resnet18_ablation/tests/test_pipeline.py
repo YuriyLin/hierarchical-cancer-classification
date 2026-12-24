@@ -7,7 +7,7 @@ from PIL import Image
 import numpy as np
 
 from multicancer.data import BKTree, prepare, validate, load_manifest
-from multicancer.train import build_model, set_training
+from multicancer.train import build_model, device_for, set_training
 
 
 def test_bktree_matches_exhaustive():
@@ -60,3 +60,18 @@ def test_conflicting_identical_labels_fail(tmp_path):
         Image.new('RGB',(20,20),'red').save(tmp_path/label/'x.png')
     with pytest.raises(ValueError,match='conflicting labels'):
         prepare(tmp_path,tmp_path/'out.json',expected_classes=2)
+
+
+@pytest.mark.parametrize('cuda,mps,expected',[(True,True,'cuda'),(False,True,'mps')])
+def test_auto_device_prefers_cuda_then_mps(monkeypatch,cuda,mps,expected):
+    monkeypatch.setattr(torch.cuda,'is_available',lambda:cuda)
+    monkeypatch.setattr(torch.backends.mps,'is_available',lambda:mps)
+    assert device_for('auto').type==expected
+
+
+def test_device_never_falls_back_to_cpu_silently(monkeypatch):
+    monkeypatch.setattr(torch.cuda,'is_available',lambda:False)
+    monkeypatch.setattr(torch.backends.mps,'is_available',lambda:False)
+    for name in ('auto','cuda','mps'):
+        with pytest.raises(RuntimeError):device_for(name)
+    assert device_for('cpu').type=='cpu'

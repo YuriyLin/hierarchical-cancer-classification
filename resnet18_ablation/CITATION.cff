@@ -2,8 +2,7 @@ cff-version: 1.2.0
 message: "If you reuse this course project, cite the project and the original datasets listed in docs/DATA_CARD.md."
 title: "Multi-Cancer image classification with ResNet18 and PyTorch MPS"
 authors:
-  - family-names: "劉"
-    given-names: "棓嘉"
+  - name: "CE6146 Group 8"
 version: 1.0.0
 date-released: 2026-12-14
 type: software

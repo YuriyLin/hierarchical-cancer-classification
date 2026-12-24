@@ -4,7 +4,7 @@ CE6146 Introduction to Deep Learning, final project (National Central University
 
 **Question.** Doctors usually decide *which organ* first and *which subtype* second. Does a deep model
 also benefit from that order? We compare a single flat 26-class classifier against an organ-first
-two-stage model (an organ router followed by 8 per-organ experts) on a leakage-free split.
+two-stage model (an organ router followed by 8 per-organ experts) on a near-duplicate-aware split.
 
 **Answer.** No. Organ routing is almost perfect (3 to 6 routing errors out of 13,456 test images), and
 almost all remaining errors are between subtypes of the same organ, so the hierarchy adds parameters
@@ -28,7 +28,7 @@ The code walks the folder recursively and reads labels from the folder names
 
 ## Method
 
-- **Leakage-free group split.** The dataset was balanced by augmenting small source sets, so many images
+- **Near-duplicate-aware group split.** The dataset was balanced by augmenting small source sets, so many images
   have rotated or flipped near-duplicates. We hash every image with a rotation/flip-invariant pHash
   (`src/leakage.py`), group near-duplicates (Hamming distance ≤ 6, same subtype) and keep each group on
   one side of the split. Per subtype: 1,500 train / 250 val / 500 test before grouping, giving
@@ -64,6 +64,21 @@ The code walks the folder recursively and reads labels from the folder names
 Full tables, per-class recall, per-organ recall and confusion matrices are in [`results/`](results/).
 Oral cancer is the hardest organ for every variant (about 92% recall with ResNet-18, 97% with Swin-T).
 Latency was measured on different GPUs (ResNet-18 on an RTX 4070 SUPER, Swin-T on a Kaggle GPU), so compare it only within a backbone.
+
+## ResNet-18 fine-tuning ablation (slides 4-7)
+
+[`resnet18_ablation/`](resnet18_ablation/) holds the earlier flat ResNet-18 study, with its own code, data audit,
+fixed split and per-image predictions (documentation in Chinese). It uses a **different split and training setup**
+from the main experiment, so its numbers are not directly comparable with the table above.
+
+| Experiment | Setup | Test accuracy | Test macro-F1 |
+|---|---|---|---|
+| A | frozen backbone | 93.45 | 93.36 |
+| **B** | **full fine-tuning** | **98.63** | **98.59** |
+| C | fine-tuning + affine augmentation | 98.47 | 98.48 |
+
+Split: 77,672 train / 25,576 val / 25,399 test images. `make setup && make replay` inside that folder recomputes
+these metrics from the stored predictions, without the dataset or a GPU.
 
 ## Reproducibility
 
@@ -106,10 +121,13 @@ src/explain.py      confusion matrix and other plots
 kaggle/             notebook builder and Kaggle kernel template
 splits/             exact train / val / test image lists (relative paths)
 results/            final metrics and figures for ResNet-18 and Swin-T
+resnet18_ablation/  separate ResNet-18 A/B/C study (slides 4-7) with its own split and reports
 ```
 
 ## Limitations
 
 Research use only, not a diagnostic tool. pHash finds rotated and flipped copies but misses crops and
-zooms, so some leakage may remain. Each organ comes from a different source dataset and modality, which
+zooms, so leakage between splits is reduced but not ruled out: many images are augmented copies of a much
+smaller set of originals (for example, 250 originals per lung and colon class), and the dataset has no
+original-image or patient IDs to group by. Each organ comes from a different source dataset and modality, which
 makes organ identification close to trivial and may explain why organ-first routing does not help.

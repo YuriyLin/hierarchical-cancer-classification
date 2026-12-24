@@ -12,7 +12,7 @@ from multicancer.train import Images, build_model
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--checkpoint', type=Path, default=Path('runs/formal_B/best.pt'))
-    parser.add_argument('--images', type=Path, default=Path('slides/assets'))
+    parser.add_argument('--images', type=Path, required=True)
     parser.add_argument('--device', choices=['cpu', 'mps', 'cuda'], default='cpu')
     parser.add_argument('--limit', type=int, default=12)
     parser.add_argument('--out', type=Path, default=Path('reports/demo_predictions.csv'))

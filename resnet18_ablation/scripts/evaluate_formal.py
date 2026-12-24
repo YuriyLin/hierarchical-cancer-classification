@@ -14,7 +14,7 @@ from multicancer.data import digest,validate
 
 
 def main():
-    p=argparse.ArgumentParser();p.add_argument('--report-dir',type=Path,default=Path('reports/final'));args=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument('--report-dir',type=Path,default=Path('reports/final'));p.add_argument('--device',choices=['auto','cuda','mps','cpu'],default='auto');args=p.parse_args()
     out=args.report_dir;out.mkdir(parents=True,exist_ok=True)
     selection_path=out/'selection_before_test.json'
     if selection_path.exists():raise ValueError('Selection already frozen; inspect existing results before rerunning')
@@ -52,7 +52,7 @@ def main():
         try:
             with (out/f'test_{exp}.log').open('w') as log:
                 subprocess.run([sys.executable,'-m','multicancer.train','evaluate','--root','data/full','--manifest',str(manifest_path),
-                    '--checkpoint',record['checkpoint'],'--out',f'runs/final_test_{exp}','--device','mps'],
+                    '--checkpoint',record['checkpoint'],'--out',f'runs/final_test_{exp}','--device',args.device],
                     check=True,env=env,stdout=log,stderr=subprocess.STDOUT)
             progress['completed'].append(exp);print(f'Test {exp} completed',flush=True)
         except Exception as e:

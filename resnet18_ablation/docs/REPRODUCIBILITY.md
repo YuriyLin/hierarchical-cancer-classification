@@ -50,7 +50,6 @@ split 讀取已還原的 `data/sample_manifest.json`，將之前 smoke 看過的
 export PYTHONPATH="$PWD/src"
 export TORCH_HOME="$PWD/.cache/torch"
 export MPLCONFIGDIR="$PWD/.cache/matplotlib"
-export SSL_CERT_FILE=/etc/ssl/cert.pem
 .venv/bin/python scripts/download_sample.py --per-class 12
 # make restore 已提供 sample manifest，不要重新切分。
 bash scripts/run_smoke.sh
@@ -60,6 +59,8 @@ bash scripts/run_smoke.sh
 
 ## 環境
 
-實測 Python 3.11.18、torch 2.15.0、torchvision 0.29.2，arm64／MPS。以 requirements-lock.txt 固定依賴。MPS 在無 GPU 權限的沙箱不可用時，改於一般本機 Terminal 執行；不自動退回 CPU。
+實測 Python 3.11.18、torch 2.15.0、torchvision 0.29.2，arm64／MPS。以 requirements-lock.txt 固定依賴。訓練與評估預設 `--device auto`（CUDA 優先，其次 MPS），不自動退回 CPU。MPS 在無 GPU 權限的沙箱不可用時，改於一般本機 Terminal 執行。
+
+`reports/full/code_snapshot.json` 記錄的是原始正式訓練當時的程式雜湊；之後 `train.py` 加入 CUDA 裝置選擇，因此雜湊不同，模型、資料處理與超參數沒有改變。
 
 thread 排程、MPS kernel 與版本可能造成非逐位一致。重現應核對切分雜湊、設定、選模程序及數值差異，不以不同環境下 checkpoint 檔案 SHA 相同作為唯一條件。

@@ -24,6 +24,15 @@ from .data import digest, load_manifest, prepare
 
 
 def device_for(name):
+    if name == 'auto':
+        if torch.cuda.is_available():
+            name = 'cuda'
+        elif torch.backends.mps.is_available():
+            name = 'mps'
+        else:
+            raise RuntimeError('No CUDA or MPS device found. Use --device cpu only intentionally.')
+    if name == 'cuda' and not torch.cuda.is_available():
+        raise RuntimeError('CUDA unavailable. Check the driver and the installed torch build.')
     if name == 'mps' and not torch.backends.mps.is_available():
         raise RuntimeError('MPS unavailable in this process. Run in a normal local Terminal outside the sandbox; use --device cpu only intentionally.')
     return torch.device(name)
@@ -170,6 +179,7 @@ def train(args):
     val_dl=loader(args.root,manifest,'val',args.batch_size,args.workers,args.seed)
     out.mkdir(parents=True)
     config=vars(args).copy()
+    config['device']=device.type
     config.update(torch=str(torch.__version__),torchvision=str(torchvision.__version__),python=platform.python_version(),
                   platform=platform.platform(),manifest_sha256=digest(args.manifest),weights='ResNet18_Weights.IMAGENET1K_V1',
                   smoke=bool(args.max_batches),trainable_parameters=sum(p.numel() for p in model.parameters() if p.requires_grad))
@@ -237,7 +247,7 @@ def main():
     ev=sub.add_parser('evaluate')
     for child in (tr,ev):
         child.add_argument('--root',required=True);child.add_argument('--manifest',required=True)
-        child.add_argument('--out',required=True);child.add_argument('--device',choices=['mps','cpu'],default='mps')
+        child.add_argument('--out',required=True);child.add_argument('--device',choices=['auto','cuda','mps','cpu'],default='auto')
     tr.add_argument('--experiment',choices=['A','B','C'],required=True)
     tr.add_argument('--epochs',type=int,default=10);tr.add_argument('--batch-size',type=int,default=16)
     tr.add_argument('--workers',type=int,default=0);tr.add_argument('--seed',type=int,default=42)

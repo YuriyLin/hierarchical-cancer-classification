@@ -1,18 +1,18 @@
 # Multi-Cancer：CNN 分類表現與錯誤分析
 
-CE6146 Introduction to Deep Learning 期末專題，2026/12/17 報告。組員：**115527006 劉棓嘉、115527001 林佑城**。
+CE6146 Introduction to Deep Learning 期末專題，Group 8。本資料夾是簡報第 4–7 頁 ResNet-18 A／B／C 實驗的程式、固定切分與結果。它與[主實驗](../README.md)（flat vs. hierarchical）使用不同的切分與訓練設定，兩邊的數字不能直接相比。
 
 本專題研究 CNN 在 Multi-Cancer 的分類表現、哪些影像類別容易混淆，以及資料特性如何限制結果解讀。以 ImageNet 預訓練 ResNet18 的 A／B／C 實驗支持分析，並檢查重複與同源洩漏風險。正式實驗與固定測試評估已完成。
 
 **研究問題：** CNN 分類得如何？哪些影像類別容易混淆？資料特性如何限制結果可信度？
 
-題目已於 2026/12/15 確認，見 [專題範圍](../報告/專題說明.md)。[AI 使用紀錄](../報告/AI使用紀錄.md) 為待學生核對的草稿。
-
-英文版共 22 頁，沒有附錄，預計主講 12:30、Q&A 2:30，實際需演練確認。[原中文版本](slides/README.md) 保留為歷史草稿。
-
 ## 執行前先確認位置
 
-先在 Terminal 切換到 `研究專案/` 再執行指令。要讀報告，請從 [報告入口](../報告/README.md) 開始。
+以下指令都在 `resnet18_ablation/` 執行：
+
+```bash
+cd resnet18_ablation
+```
 
 ## 成果
 
@@ -24,7 +24,6 @@ CE6146 Introduction to Deep Learning 期末專題，2026/12/17 報告。組員�
 
 三組各 5 epochs，seed=42；測試前依驗證 Macro-F1 選定 B。Test 共 25,399 張，各組以選定 checkpoint 完整評估一次。本次增強未改善整體指標，這不代表增強普遍無效，也未證明模型差異具統計顯著性。
 
-- [英文簡報](../報告/Multi-Cancer_English_2026-12-17.pptx)、[英文逐頁講稿](../報告/英文講稿.md)、[英文 Q&A](../報告/問答準備.md)、[投影片預覽](slides/en/README.md)
 - [完整比較、混淆矩陣與錯誤案例](reports/final/comparison.md)、[比較 CSV](reports/final/comparison.csv)
 - [完整稽核報告](reports/full/audit_report.md)、[資料卡與來源](docs/DATA_CARD.md)、[重現說明](docs/REPRODUCIBILITY.md)
 
@@ -55,7 +54,7 @@ CE6146 Introduction to Deep Learning 期末專題，2026/12/17 報告。組員�
 
 實測平台為 Apple Silicon MacBook M1 Pro、arm64 Python **3.11.18**、PyTorch **2.15.0**、torchvision **0.29.2**，使用 MPS。完整版本鎖定於 requirements-lock.txt。以專案 `.venv` 執行，無需修改系統 Python。
 
-以下指令皆在 repository 根目錄執行，需先備妥 `uv`：
+需先備妥 `uv`（Linux 或 macOS；Windows 請用 WSL2，因為 Makefile 與下載腳本使用 POSIX 功能）：
 
 ```bash
 make setup
@@ -64,7 +63,7 @@ make test
 python scripts/check_environment.py
 ```
 
-若獨立 Python 出現 HTTPS 憑證錯誤，此 Mac 可用 `export SSL_CERT_FILE=/etc/ssl/cert.pem`。MPS 不可用時訓練會明確失敗；CPU 僅用於單元測試或明確指定 `--device cpu` 的實驗。
+若獨立 Python 出現 HTTPS 憑證錯誤，此 Mac 可用 `export SSL_CERT_FILE=/etc/ssl/cert.pem`。訓練與評估預設 `--device auto`：有 CUDA 用 CUDA，否則用 MPS；兩者都沒有時會明確失敗，CPU 需明確指定 `--device cpu`。用 make 時可寫 `make train DEVICE=cuda`、`make evaluate DEVICE=cuda`。公布的數字是在 MPS 上得到；CUDA 路徑尚未做過完整重訓。
 
 ## 快速重建既有報表
 
@@ -83,7 +82,7 @@ make replay
 ```bash
 make restore       # byte-for-byte 相同 manifest，不還原 run 輸出
 make download      # Kaggle v3 下載、解壓與 CRC 檢查
-make train         # A/B/C 各 5 epochs，MPS、batch size 16
+make train         # A/B/C 各 5 epochs，CUDA 或 MPS、batch size 16
 make evaluate      # 各組最佳 validation Macro-F1 checkpoint 評估 test
 make report        # 新報告輸出至 reports/reproduced/
 ```
@@ -109,7 +108,6 @@ tests/                凍結骨幹、分組、完整性與還原保護測試
 artifacts/            固定 manifest、封存預測及 SHA256 索引
 reports/full/         資料分布、來源、稽核及原始訓練摘要
 reports/final/        已公布指標、矩陣與錯誤案例
-slides/               PPTX、預覽、講稿、原始碼與影像來源
 docs/                 重現流程與資料卡
 data/ runs/           本機影像與模型輸出，不納入 Git
 ```
